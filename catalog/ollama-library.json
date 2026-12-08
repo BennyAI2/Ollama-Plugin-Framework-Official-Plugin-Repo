@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://ollama.com/search",
-  "synced_at": "2026-12-07T07:07:54.727Z",
+  "synced_at": "2026-12-08T01:35:58.845Z",
   "model_count": 278,
   "models": [
     {
@@ -127,7 +127,7 @@
       "id": "qwen4",
       "name": "qwen4",
       "description": "Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
-      "updatedRel": "3d",
+      "updatedRel": "4d",
       "updatedTitle": "December 3, 2026",
       "updatedIso": "2026-12-03T00:00:00.000Z",
       "capabilities": [
@@ -137,8 +137,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "516.4K",
-      "pullsCount": 516352,
+      "pullsText": "618.4K",
+      "pullsCount": 618389,
       "tagCount": 7,
       "contextWindow": "1M",
       "contextTokens": 1000000,
@@ -237,8 +237,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "20.9K",
-      "pullsCount": 20916,
+      "pullsText": "24.7K",
+      "pullsCount": 24697,
       "tagCount": 18,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -329,7 +329,7 @@
       "id": "flint-1.1",
       "name": "flint-1.1",
       "description": "Recursive's mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window.",
-      "updatedRel": "4d",
+      "updatedRel": "5d",
       "updatedTitle": "December 2, 2026",
       "updatedIso": "2026-12-02T00:00:00.000Z",
       "capabilities": [
@@ -338,8 +338,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "11.7K",
-      "pullsCount": 11716,
+      "pullsText": "13.6K",
+      "pullsCount": 13641,
       "tagCount": 7,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -427,7 +427,7 @@
       "id": "glm-5.4",
       "name": "glm-5.4",
       "description": "GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture.",
-      "updatedRel": "5d",
+      "updatedRel": "6d",
       "updatedTitle": "December 1, 2026",
       "updatedIso": "2026-12-01T00:00:00.000Z",
       "capabilities": [
@@ -466,7 +466,7 @@
       "id": "molmo3",
       "name": "molmo3",
       "description": "Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
-      "updatedRel": "3d",
+      "updatedRel": "4d",
       "updatedTitle": "December 3, 2026",
       "updatedIso": "2026-12-03T00:00:00.000Z",
       "capabilities": [
@@ -474,8 +474,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "6,235",
-      "pullsCount": 6235,
+      "pullsText": "7,676",
+      "pullsCount": 7676,
       "tagCount": 7,
       "contextWindow": "16K",
       "contextTokens": 16000,
@@ -566,7 +566,7 @@
       "id": "ergo",
       "name": "ergo",
       "description": "Amazon's frontier open-weights model for software engineering and agentic workflows.",
-      "updatedRel": "5d",
+      "updatedRel": "6d",
       "updatedTitle": "December 1, 2026",
       "updatedIso": "2026-12-01T00:00:00.000Z",
       "capabilities": [
@@ -605,7 +605,7 @@
       "id": "inkling-2-mini",
       "name": "inkling-2-mini",
       "description": "Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.",
-      "updatedRel": "2d",
+      "updatedRel": "3d",
       "updatedTitle": "December 4, 2026",
       "updatedIso": "2026-12-04T00:00:00.000Z",
       "capabilities": [
@@ -615,8 +615,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "343.6K",
-      "pullsCount": 343638,
+      "pullsText": "360.9K",
+      "pullsCount": 360932,
       "tagCount": 5,
       "contextWindow": "1M",
       "contextTokens": 1000000,
@@ -684,7 +684,7 @@
       "id": "ripple-preview",
       "name": "ripple-preview",
       "description": "65B dense model built for agentic coding, with up to 1M tokens of context.",
-      "updatedRel": "3w",
+      "updatedRel": "4w",
       "updatedTitle": "November 9, 2026",
       "updatedIso": "2026-11-09T00:00:00.000Z",
       "capabilities": [
@@ -693,8 +693,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "216.5K",
-      "pullsCount": 216483,
+      "pullsText": "217.6K",
+      "pullsCount": 217575,
       "tagCount": 7,
       "contextWindow": "2M",
       "contextTokens": 2000000,
@@ -864,7 +864,7 @@
       "id": "qwen3.8",
       "name": "qwen3.8",
       "description": "Qwen3.8 delivers substantial gains across coding, professional work, research, and long-horizon agentic tasks.",
-      "updatedRel": "4d",
+      "updatedRel": "5d",
       "updatedTitle": "December 2, 2026",
       "updatedIso": "2026-12-02T00:00:00.000Z",
       "capabilities": [
@@ -874,8 +874,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "8.5M",
-      "pullsCount": 8540631,
+      "pullsText": "8.6M",
+      "pullsCount": 8608827,
       "tagCount": 13,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -985,8 +985,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "212.9K",
-      "pullsCount": 212864,
+      "pullsText": "215.4K",
+      "pullsCount": 215413,
       "tagCount": 8,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -1095,8 +1095,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "973.1K",
-      "pullsCount": 973121,
+      "pullsText": "976.2K",
+      "pullsCount": 976164,
       "tagCount": 11,
       "contextWindow": "1M",
       "contextTokens": 1000000,
@@ -1206,8 +1206,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "265.3K",
-      "pullsCount": 265324,
+      "pullsText": "268.3K",
+      "pullsCount": 268330,
       "tagCount": 9,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -1290,8 +1290,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "570.5K",
-      "pullsCount": 570499,
+      "pullsText": "572.6K",
+      "pullsCount": 572582,
       "tagCount": 6,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -1380,8 +1380,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "192.5K",
-      "pullsCount": 192536,
+      "pullsText": "194.3K",
+      "pullsCount": 194323,
       "tagCount": 14,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -1466,6 +1466,90 @@
       "defaultSizeText": "113MB"
     },
     {
+      "id": "embeddinggemma-2",
+      "name": "embeddinggemma-2",
+      "description": "EmbeddingGemma 2 is a multimodal embedding model from Google built on the Gemma 4 architecture.",
+      "updatedRel": "1mo",
+      "updatedTitle": "October 15, 2026",
+      "updatedIso": "2026-10-15T00:00:00.000Z",
+      "capabilities": [
+        "vision",
+        "embedding",
+        "audio"
+      ],
+      "isCloud": false,
+      "isLocal": true,
+      "pullsText": "271.2K",
+      "pullsCount": 271162,
+      "tagCount": 21,
+      "contextWindow": "256K",
+      "contextTokens": 256000,
+      "paramSizes": [
+        "270m",
+        "440m",
+        "570m",
+        "740m"
+      ],
+      "popularRank": 20,
+      "tags": [
+        {
+          "tag": "embeddinggemma-2:740m",
+          "shortTag": "740m",
+          "isLatest": true,
+          "isCloud": false,
+          "sizeGB": 1.3,
+          "minSizeGB": 1.3,
+          "sizeText": "1.3GB",
+          "contextWindow": "256K"
+        },
+        {
+          "tag": "embeddinggemma-2:latest",
+          "shortTag": "latest",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 1.3,
+          "minSizeGB": 1.3,
+          "sizeText": "1.3GB",
+          "contextWindow": "256K"
+        },
+        {
+          "tag": "embeddinggemma-2:270m",
+          "shortTag": "270m",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 0.37,
+          "minSizeGB": 0.3,
+          "sizeText": "304MB - 378MB",
+          "contextWindow": "256K"
+        },
+        {
+          "tag": "embeddinggemma-2:440m",
+          "shortTag": "440m",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 0.7,
+          "minSizeGB": 0.66,
+          "sizeText": "671MB - 714MB",
+          "contextWindow": "256K"
+        },
+        {
+          "tag": "embeddinggemma-2:570m",
+          "shortTag": "570m",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 0.97,
+          "minSizeGB": 0.9,
+          "sizeText": "918MB - 990MB",
+          "contextWindow": "256K"
+        }
+      ],
+      "hasLocal": true,
+      "hasCloud": false,
+      "defaultTag": "embeddinggemma-2:740m",
+      "defaultSizeGB": 1.3,
+      "defaultSizeText": "1.3GB"
+    },
+    {
       "id": "lfm3",
       "name": "lfm3",
       "description": "LFM3-1.7B is a tri-hybrid model for local agents and specialized applications.",
@@ -1478,15 +1562,15 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "151.3K",
-      "pullsCount": 151286,
+      "pullsText": "153.4K",
+      "pullsCount": 153363,
       "tagCount": 9,
       "contextWindow": "256K",
       "contextTokens": 256000,
       "paramSizes": [
         "1.7b"
       ],
-      "popularRank": 20,
+      "popularRank": 21,
       "tags": [
         {
           "tag": "lfm3:1.7b",
@@ -1576,90 +1660,6 @@
       "defaultSizeText": "1.1GB - 1.7GB"
     },
     {
-      "id": "embeddinggemma-2",
-      "name": "embeddinggemma-2",
-      "description": "EmbeddingGemma 2 is a multimodal embedding model from Google built on the Gemma 4 architecture.",
-      "updatedRel": "1mo",
-      "updatedTitle": "October 15, 2026",
-      "updatedIso": "2026-10-15T00:00:00.000Z",
-      "capabilities": [
-        "vision",
-        "embedding",
-        "audio"
-      ],
-      "isCloud": false,
-      "isLocal": true,
-      "pullsText": "264.3K",
-      "pullsCount": 264261,
-      "tagCount": 21,
-      "contextWindow": "256K",
-      "contextTokens": 256000,
-      "paramSizes": [
-        "270m",
-        "440m",
-        "570m",
-        "740m"
-      ],
-      "popularRank": 21,
-      "tags": [
-        {
-          "tag": "embeddinggemma-2:740m",
-          "shortTag": "740m",
-          "isLatest": true,
-          "isCloud": false,
-          "sizeGB": 1.3,
-          "minSizeGB": 1.3,
-          "sizeText": "1.3GB",
-          "contextWindow": "256K"
-        },
-        {
-          "tag": "embeddinggemma-2:latest",
-          "shortTag": "latest",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 1.3,
-          "minSizeGB": 1.3,
-          "sizeText": "1.3GB",
-          "contextWindow": "256K"
-        },
-        {
-          "tag": "embeddinggemma-2:270m",
-          "shortTag": "270m",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 0.37,
-          "minSizeGB": 0.3,
-          "sizeText": "304MB - 378MB",
-          "contextWindow": "256K"
-        },
-        {
-          "tag": "embeddinggemma-2:440m",
-          "shortTag": "440m",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 0.7,
-          "minSizeGB": 0.66,
-          "sizeText": "671MB - 714MB",
-          "contextWindow": "256K"
-        },
-        {
-          "tag": "embeddinggemma-2:570m",
-          "shortTag": "570m",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 0.97,
-          "minSizeGB": 0.9,
-          "sizeText": "918MB - 990MB",
-          "contextWindow": "256K"
-        }
-      ],
-      "hasLocal": true,
-      "hasCloud": false,
-      "defaultTag": "embeddinggemma-2:740m",
-      "defaultSizeGB": 1.3,
-      "defaultSizeText": "1.3GB"
-    },
-    {
       "id": "d3",
       "name": "d3",
       "description": "Turn text, structured data, and images into scored choices, yes/no answers, and ratings.",
@@ -1672,8 +1672,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "174.3K",
-      "pullsCount": 174253,
+      "pullsText": "178.6K",
+      "pullsCount": 178623,
       "tagCount": 16,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -1755,8 +1755,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "842.4K",
-      "pullsCount": 842401,
+      "pullsText": "845.5K",
+      "pullsCount": 845545,
       "tagCount": 9,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -1856,8 +1856,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "106.1K",
-      "pullsCount": 106069,
+      "pullsText": "107.5K",
+      "pullsCount": 107547,
       "tagCount": 11,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -1958,8 +1958,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "505.5K",
-      "pullsCount": 505465,
+      "pullsText": "508K",
+      "pullsCount": 508023,
       "tagCount": 15,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -2069,8 +2069,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "212.5K",
-      "pullsCount": 212526,
+      "pullsText": "215.2K",
+      "pullsCount": 215221,
       "tagCount": 13,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -2167,8 +2167,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "376.6K",
-      "pullsCount": 376580,
+      "pullsText": "380.1K",
+      "pullsCount": 380125,
       "tagCount": 49,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -2259,8 +2259,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "138.4K",
-      "pullsCount": 138401,
+      "pullsText": "139.4K",
+      "pullsCount": 139435,
       "tagCount": 7,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -2350,7 +2350,7 @@
       "id": "qwen3.8-flash-next",
       "name": "qwen3.8-flash-next",
       "description": "This experimental preview of the architecture that will underpin Qwen4.",
-      "updatedRel": "3w",
+      "updatedRel": "4w",
       "updatedTitle": "November 9, 2026",
       "updatedIso": "2026-11-09T00:00:00.000Z",
       "capabilities": [
@@ -2360,8 +2360,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "326.3K",
-      "pullsCount": 326321,
+      "pullsText": "330.7K",
+      "pullsCount": 330687,
       "tagCount": 6,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -2449,8 +2449,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "106.9K",
-      "pullsCount": 106920,
+      "pullsText": "108.1K",
+      "pullsCount": 108071,
       "tagCount": 8,
       "contextWindow": "125K",
       "contextTokens": 125000,
@@ -2559,8 +2559,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "75K",
-      "pullsCount": 75001,
+      "pullsText": "75.8K",
+      "pullsCount": 75791,
       "tagCount": 5,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -2639,8 +2639,8 @@
       ],
       "isCloud": true,
       "isLocal": true,
-      "pullsText": "158.2K",
-      "pullsCount": 158180,
+      "pullsText": "159.9K",
+      "pullsCount": 159920,
       "tagCount": 9,
       "contextWindow": "64K",
       "contextTokens": 64000,
@@ -2738,6 +2738,107 @@
       "defaultSizeText": "18GB - 20GB"
     },
     {
+      "id": "d1",
+      "name": "d1",
+      "description": "d1 is a 3B decision model from Liquid AI, built on LFM2.5-VL-3B",
+      "updatedRel": "1mo",
+      "updatedTitle": "October 27, 2026",
+      "updatedIso": "2026-10-27T00:00:00.000Z",
+      "capabilities": [
+        "vision",
+        "decision"
+      ],
+      "isCloud": false,
+      "isLocal": true,
+      "pullsText": "120K",
+      "pullsCount": 119997,
+      "tagCount": 7,
+      "contextWindow": "32K",
+      "contextTokens": 32000,
+      "paramSizes": [
+        "2b",
+        "3b"
+      ],
+      "popularRank": 33,
+      "tags": [
+        {
+          "tag": "d1:3b",
+          "shortTag": "3b",
+          "isLatest": true,
+          "isCloud": false,
+          "sizeGB": 3.7,
+          "minSizeGB": 3.7,
+          "sizeText": "3.7GB",
+          "contextWindow": "32K"
+        },
+        {
+          "tag": "d1:latest",
+          "shortTag": "latest",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 3.7,
+          "minSizeGB": 3.7,
+          "sizeText": "3.7GB",
+          "contextWindow": "32K"
+        },
+        {
+          "tag": "d1:2b",
+          "shortTag": "2b",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 3.9,
+          "minSizeGB": 3.9,
+          "sizeText": "3.9GB",
+          "contextWindow": "125K"
+        },
+        {
+          "tag": "d1:2b-mlx-bf16",
+          "shortTag": "2b-mlx-bf16",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 3.9,
+          "minSizeGB": 3.9,
+          "sizeText": "3.9GB",
+          "contextWindow": "125K"
+        },
+        {
+          "tag": "d1:2b-mxfp8",
+          "shortTag": "2b-mxfp8",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 2.4,
+          "minSizeGB": 2.4,
+          "sizeText": "2.4GB",
+          "contextWindow": "125K"
+        },
+        {
+          "tag": "d1:2b-nvfp4",
+          "shortTag": "2b-nvfp4",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 1.7,
+          "minSizeGB": 1.7,
+          "sizeText": "1.7GB",
+          "contextWindow": "125K"
+        },
+        {
+          "tag": "d1:3b-q8_0",
+          "shortTag": "3b-q8_0",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 3.7,
+          "minSizeGB": 3.7,
+          "sizeText": "3.7GB",
+          "contextWindow": "32K"
+        }
+      ],
+      "hasLocal": true,
+      "hasCloud": false,
+      "defaultTag": "d1:3b",
+      "defaultSizeGB": 3.7,
+      "defaultSizeText": "3.7GB"
+    },
+    {
       "id": "lfm3-vl",
       "name": "lfm3-vl",
       "description": "LFM3-VL-2B is a vision-language model for on-device visual understanding.",
@@ -2751,15 +2852,15 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "87.1K",
-      "pullsCount": 87050,
+      "pullsText": "88.3K",
+      "pullsCount": 88302,
       "tagCount": 9,
       "contextWindow": "125K",
       "contextTokens": 125000,
       "paramSizes": [
         "2b"
       ],
-      "popularRank": 33,
+      "popularRank": 34,
       "tags": [
         {
           "tag": "lfm3-vl:2b",
@@ -2849,107 +2950,6 @@
       "defaultSizeText": "1.5GB - 1.7GB"
     },
     {
-      "id": "d1",
-      "name": "d1",
-      "description": "d1 is a 3B decision model from Liquid AI, built on LFM2.5-VL-3B",
-      "updatedRel": "1mo",
-      "updatedTitle": "October 27, 2026",
-      "updatedIso": "2026-10-27T00:00:00.000Z",
-      "capabilities": [
-        "vision",
-        "decision"
-      ],
-      "isCloud": false,
-      "isLocal": true,
-      "pullsText": "116.5K",
-      "pullsCount": 116545,
-      "tagCount": 7,
-      "contextWindow": "32K",
-      "contextTokens": 32000,
-      "paramSizes": [
-        "2b",
-        "3b"
-      ],
-      "popularRank": 34,
-      "tags": [
-        {
-          "tag": "d1:3b",
-          "shortTag": "3b",
-          "isLatest": true,
-          "isCloud": false,
-          "sizeGB": 3.7,
-          "minSizeGB": 3.7,
-          "sizeText": "3.7GB",
-          "contextWindow": "32K"
-        },
-        {
-          "tag": "d1:latest",
-          "shortTag": "latest",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 3.7,
-          "minSizeGB": 3.7,
-          "sizeText": "3.7GB",
-          "contextWindow": "32K"
-        },
-        {
-          "tag": "d1:2b",
-          "shortTag": "2b",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 3.9,
-          "minSizeGB": 3.9,
-          "sizeText": "3.9GB",
-          "contextWindow": "125K"
-        },
-        {
-          "tag": "d1:2b-mlx-bf16",
-          "shortTag": "2b-mlx-bf16",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 3.9,
-          "minSizeGB": 3.9,
-          "sizeText": "3.9GB",
-          "contextWindow": "125K"
-        },
-        {
-          "tag": "d1:2b-mxfp8",
-          "shortTag": "2b-mxfp8",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 2.4,
-          "minSizeGB": 2.4,
-          "sizeText": "2.4GB",
-          "contextWindow": "125K"
-        },
-        {
-          "tag": "d1:2b-nvfp4",
-          "shortTag": "2b-nvfp4",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 1.7,
-          "minSizeGB": 1.7,
-          "sizeText": "1.7GB",
-          "contextWindow": "125K"
-        },
-        {
-          "tag": "d1:3b-q8_0",
-          "shortTag": "3b-q8_0",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 3.7,
-          "minSizeGB": 3.7,
-          "sizeText": "3.7GB",
-          "contextWindow": "32K"
-        }
-      ],
-      "hasLocal": true,
-      "hasCloud": false,
-      "defaultTag": "d1:3b",
-      "defaultSizeGB": 3.7,
-      "defaultSizeText": "3.7GB"
-    },
-    {
       "id": "strands-decider",
       "name": "strands-decider",
       "description": "A 2B decision model from Strands Agents for fast classification, routing, and scoring.",
@@ -2961,8 +2961,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "144.8K",
-      "pullsCount": 144825,
+      "pullsText": "145.4K",
+      "pullsCount": 145426,
       "tagCount": 5,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -3042,8 +3042,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "98.6K",
-      "pullsCount": 98616,
+      "pullsText": "100.9K",
+      "pullsCount": 100949,
       "tagCount": 8,
       "contextWindow": "125K",
       "contextTokens": 125000,
@@ -3131,117 +3131,6 @@
       "defaultSizeText": "850MB"
     },
     {
-      "id": "lfm3-audio",
-      "name": "lfm3-audio",
-      "description": "LFM3-Audio-2B is a compact, fully featured audio model.",
-      "updatedRel": "1mo",
-      "updatedTitle": "October 29, 2026",
-      "updatedIso": "2026-10-29T00:00:00.000Z",
-      "capabilities": [
-        "vision",
-        "tools",
-        "audio"
-      ],
-      "isCloud": false,
-      "isLocal": true,
-      "pullsText": "73.7K",
-      "pullsCount": 73691,
-      "tagCount": 8,
-      "contextWindow": "125K",
-      "contextTokens": 125000,
-      "paramSizes": [
-        "2b"
-      ],
-      "popularRank": 37,
-      "tags": [
-        {
-          "tag": "lfm3-audio:2b",
-          "shortTag": "2b",
-          "isLatest": true,
-          "isCloud": false,
-          "sizeGB": 2.1,
-          "minSizeGB": 1.7,
-          "sizeText": "1.7GB - 2.1GB",
-          "contextWindow": "125K"
-        },
-        {
-          "tag": "lfm3-audio:latest",
-          "shortTag": "latest",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 2.1,
-          "minSizeGB": 1.7,
-          "sizeText": "1.7GB - 2.1GB",
-          "contextWindow": "125K"
-        },
-        {
-          "tag": "lfm3-audio:2b-mlx-bf16",
-          "shortTag": "2b-mlx-bf16",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 4.2,
-          "minSizeGB": 4.2,
-          "sizeText": "4.2GB",
-          "contextWindow": ""
-        },
-        {
-          "tag": "lfm3-audio:2b-mxfp8",
-          "shortTag": "2b-mxfp8",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 2.7,
-          "minSizeGB": 2.7,
-          "sizeText": "2.7GB",
-          "contextWindow": ""
-        },
-        {
-          "tag": "lfm3-audio:2b-nvfp4",
-          "shortTag": "2b-nvfp4",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 2.1,
-          "minSizeGB": 2.1,
-          "sizeText": "2.1GB",
-          "contextWindow": ""
-        },
-        {
-          "tag": "lfm3-audio:2b-q4_K_M",
-          "shortTag": "2b-q4_K_M",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 1.7,
-          "minSizeGB": 1.7,
-          "sizeText": "1.7GB",
-          "contextWindow": "125K"
-        },
-        {
-          "tag": "lfm3-audio:2b-q8_0",
-          "shortTag": "2b-q8_0",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 2.4,
-          "minSizeGB": 2.4,
-          "sizeText": "2.4GB",
-          "contextWindow": "125K"
-        },
-        {
-          "tag": "lfm3-audio:2b-bf16",
-          "shortTag": "2b-bf16",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 4,
-          "minSizeGB": 4,
-          "sizeText": "4.0GB",
-          "contextWindow": "125K"
-        }
-      ],
-      "hasLocal": true,
-      "hasCloud": false,
-      "defaultTag": "lfm3-audio:2b",
-      "defaultSizeGB": 2.1,
-      "defaultSizeText": "1.7GB - 2.1GB"
-    },
-    {
       "id": "nemotron-3.5-bolt",
       "name": "nemotron-3.5-bolt",
       "description": "Nemotron 3.5 Bolt is NVIDIA’s compact vision-language model for local coding, reasoning, and tool use.",
@@ -3256,15 +3145,15 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "114.6K",
-      "pullsCount": 114580,
+      "pullsText": "116.6K",
+      "pullsCount": 116632,
       "tagCount": 10,
       "contextWindow": "256K",
       "contextTokens": 256000,
       "paramSizes": [
         "e4b"
       ],
-      "popularRank": 38,
+      "popularRank": 37,
       "tags": [
         {
           "tag": "nemotron-3.5-bolt:latest",
@@ -3354,42 +3243,115 @@
       "defaultSizeText": "25GB"
     },
     {
-      "id": "glm-5.2",
-      "name": "glm-5.2",
-      "description": "GLM-5.2 is Z.ai’s flagship model for the era of long-horizon tasks.",
-      "updatedRel": "5mo",
-      "updatedTitle": "June 16, 2026",
-      "updatedIso": "2026-06-16T00:00:00.000Z",
+      "id": "lfm3-audio",
+      "name": "lfm3-audio",
+      "description": "LFM3-Audio-2B is a compact, fully featured audio model.",
+      "updatedRel": "1mo",
+      "updatedTitle": "October 29, 2026",
+      "updatedIso": "2026-10-29T00:00:00.000Z",
       "capabilities": [
+        "vision",
         "tools",
-        "thinking"
+        "audio"
       ],
-      "isCloud": true,
-      "isLocal": false,
-      "pullsText": "",
-      "pullsCount": 0,
-      "tagCount": 1,
-      "contextWindow": "1M",
-      "contextTokens": 1000000,
-      "paramSizes": [],
-      "popularRank": 39,
+      "isCloud": false,
+      "isLocal": true,
+      "pullsText": "74.7K",
+      "pullsCount": 74749,
+      "tagCount": 8,
+      "contextWindow": "125K",
+      "contextTokens": 125000,
+      "paramSizes": [
+        "2b"
+      ],
+      "popularRank": 38,
       "tags": [
         {
-          "tag": "glm-5.2:cloud",
-          "shortTag": "cloud",
+          "tag": "lfm3-audio:2b",
+          "shortTag": "2b",
+          "isLatest": true,
+          "isCloud": false,
+          "sizeGB": 2.1,
+          "minSizeGB": 1.7,
+          "sizeText": "1.7GB - 2.1GB",
+          "contextWindow": "125K"
+        },
+        {
+          "tag": "lfm3-audio:latest",
+          "shortTag": "latest",
           "isLatest": false,
-          "isCloud": true,
-          "sizeGB": 0,
-          "minSizeGB": 0,
-          "sizeText": "Cloud",
-          "contextWindow": "976K"
+          "isCloud": false,
+          "sizeGB": 2.1,
+          "minSizeGB": 1.7,
+          "sizeText": "1.7GB - 2.1GB",
+          "contextWindow": "125K"
+        },
+        {
+          "tag": "lfm3-audio:2b-mlx-bf16",
+          "shortTag": "2b-mlx-bf16",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 4.2,
+          "minSizeGB": 4.2,
+          "sizeText": "4.2GB",
+          "contextWindow": ""
+        },
+        {
+          "tag": "lfm3-audio:2b-mxfp8",
+          "shortTag": "2b-mxfp8",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 2.7,
+          "minSizeGB": 2.7,
+          "sizeText": "2.7GB",
+          "contextWindow": ""
+        },
+        {
+          "tag": "lfm3-audio:2b-nvfp4",
+          "shortTag": "2b-nvfp4",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 2.1,
+          "minSizeGB": 2.1,
+          "sizeText": "2.1GB",
+          "contextWindow": ""
+        },
+        {
+          "tag": "lfm3-audio:2b-q4_K_M",
+          "shortTag": "2b-q4_K_M",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 1.7,
+          "minSizeGB": 1.7,
+          "sizeText": "1.7GB",
+          "contextWindow": "125K"
+        },
+        {
+          "tag": "lfm3-audio:2b-q8_0",
+          "shortTag": "2b-q8_0",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 2.4,
+          "minSizeGB": 2.4,
+          "sizeText": "2.4GB",
+          "contextWindow": "125K"
+        },
+        {
+          "tag": "lfm3-audio:2b-bf16",
+          "shortTag": "2b-bf16",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 4,
+          "minSizeGB": 4,
+          "sizeText": "4.0GB",
+          "contextWindow": "125K"
         }
       ],
-      "hasLocal": false,
-      "hasCloud": true,
-      "defaultTag": "glm-5.2:cloud",
-      "defaultSizeGB": 0,
-      "defaultSizeText": "Cloud"
+      "hasLocal": true,
+      "hasCloud": false,
+      "defaultTag": "lfm3-audio:2b",
+      "defaultSizeGB": 2.1,
+      "defaultSizeText": "1.7GB - 2.1GB"
     },
     {
       "id": "nimble",
@@ -3405,15 +3367,15 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "129.6K",
-      "pullsCount": 129552,
+      "pullsText": "131.6K",
+      "pullsCount": 131646,
       "tagCount": 8,
       "contextWindow": "256K",
       "contextTokens": 256000,
       "paramSizes": [
         "9b"
       ],
-      "popularRank": 40,
+      "popularRank": 39,
       "tags": [
         {
           "tag": "nimble:9b",
@@ -3503,6 +3465,44 @@
       "defaultSizeText": "9.3GB - 9.5GB"
     },
     {
+      "id": "glm-5.2",
+      "name": "glm-5.2",
+      "description": "GLM-5.2 is Z.ai’s flagship model for the era of long-horizon tasks.",
+      "updatedRel": "5mo",
+      "updatedTitle": "June 16, 2026",
+      "updatedIso": "2026-06-16T00:00:00.000Z",
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "isCloud": true,
+      "isLocal": false,
+      "pullsText": "",
+      "pullsCount": 0,
+      "tagCount": 1,
+      "contextWindow": "1M",
+      "contextTokens": 1000000,
+      "paramSizes": [],
+      "popularRank": 40,
+      "tags": [
+        {
+          "tag": "glm-5.2:cloud",
+          "shortTag": "cloud",
+          "isLatest": false,
+          "isCloud": true,
+          "sizeGB": 0,
+          "minSizeGB": 0,
+          "sizeText": "Cloud",
+          "contextWindow": "976K"
+        }
+      ],
+      "hasLocal": false,
+      "hasCloud": true,
+      "defaultTag": "glm-5.2:cloud",
+      "defaultSizeGB": 0,
+      "defaultSizeText": "Cloud"
+    },
+    {
       "id": "clef-flash",
       "name": "clef-flash",
       "description": "Clef-Flash is a 9B multimodal model that turns a state and a schema of typed questions into decisions.",
@@ -3515,8 +3515,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "119.2K",
-      "pullsCount": 119243,
+      "pullsText": "121.5K",
+      "pullsCount": 121451,
       "tagCount": 5,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -3621,45 +3621,6 @@
       "defaultSizeText": "Cloud"
     },
     {
-      "id": "minimax-m3.1-flash",
-      "name": "minimax-m3.1-flash",
-      "description": "As a next-generation Flash model, M3.1 Flash delivers a generational leap in agentic tasks, coding, Computer Use and cybersecurity, while making online inference nearly three times faster and reducing usage costs by 70%.",
-      "updatedRel": "1mo",
-      "updatedTitle": "October 19, 2026",
-      "updatedIso": "2026-10-19T00:00:00.000Z",
-      "capabilities": [
-        "vision",
-        "tools",
-        "thinking"
-      ],
-      "isCloud": true,
-      "isLocal": false,
-      "pullsText": "",
-      "pullsCount": 0,
-      "tagCount": 1,
-      "contextWindow": "976K",
-      "contextTokens": 976000,
-      "paramSizes": [],
-      "popularRank": 43,
-      "tags": [
-        {
-          "tag": "minimax-m3.1-flash:cloud",
-          "shortTag": "cloud",
-          "isLatest": false,
-          "isCloud": true,
-          "sizeGB": 0,
-          "minSizeGB": 0,
-          "sizeText": "Cloud",
-          "contextWindow": "976K"
-        }
-      ],
-      "hasLocal": false,
-      "hasCloud": true,
-      "defaultTag": "minimax-m3.1-flash:cloud",
-      "defaultSizeGB": 0,
-      "defaultSizeText": "Cloud"
-    },
-    {
       "id": "kimi-k3.1-pro",
       "name": "kimi-k3.1-pro",
       "description": "Kimi K3.1 Pro is an open-weight, natively multimodal agentic model and our most capable 3T-class model to date, with a 1M-token context window and major gains in coding, 3D creation, financial research, and factual accuracy.",
@@ -3679,7 +3640,7 @@
       "contextWindow": "1M",
       "contextTokens": 1000000,
       "paramSizes": [],
-      "popularRank": 44,
+      "popularRank": 43,
       "apiSizeGB": 1454.1,
       "tags": [
         {
@@ -3700,6 +3661,45 @@
       "defaultSizeText": "Cloud"
     },
     {
+      "id": "minimax-m3.1-flash",
+      "name": "minimax-m3.1-flash",
+      "description": "As a next-generation Flash model, M3.1 Flash delivers a generational leap in agentic tasks, coding, Computer Use and cybersecurity, while making online inference nearly three times faster and reducing usage costs by 70%.",
+      "updatedRel": "1mo",
+      "updatedTitle": "October 19, 2026",
+      "updatedIso": "2026-10-19T00:00:00.000Z",
+      "capabilities": [
+        "vision",
+        "tools",
+        "thinking"
+      ],
+      "isCloud": true,
+      "isLocal": false,
+      "pullsText": "",
+      "pullsCount": 0,
+      "tagCount": 1,
+      "contextWindow": "976K",
+      "contextTokens": 976000,
+      "paramSizes": [],
+      "popularRank": 44,
+      "tags": [
+        {
+          "tag": "minimax-m3.1-flash:cloud",
+          "shortTag": "cloud",
+          "isLatest": false,
+          "isCloud": true,
+          "sizeGB": 0,
+          "minSizeGB": 0,
+          "sizeText": "Cloud",
+          "contextWindow": "976K"
+        }
+      ],
+      "hasLocal": false,
+      "hasCloud": true,
+      "defaultTag": "minimax-m3.1-flash:cloud",
+      "defaultSizeGB": 0,
+      "defaultSizeText": "Cloud"
+    },
+    {
       "id": "pplx-decider",
       "name": "pplx-decider",
       "description": "pplx-decider is a 27B decision model from Perplexity, fine-tuned from Qwen3.8-27B",
@@ -3712,8 +3712,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "68.8K",
-      "pullsCount": 68828,
+      "pullsText": "70.6K",
+      "pullsCount": 70627,
       "tagCount": 6,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -3842,8 +3842,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "217.8K",
-      "pullsCount": 217803,
+      "pullsText": "218.7K",
+      "pullsCount": 218747,
       "tagCount": 8,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -3929,8 +3929,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "61.2K",
-      "pullsCount": 61152,
+      "pullsText": "62.3K",
+      "pullsCount": 62313,
       "tagCount": 16,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -4047,8 +4047,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "175.1K",
-      "pullsCount": 175082,
+      "pullsText": "176K",
+      "pullsCount": 176008,
       "tagCount": 7,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -4176,8 +4176,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "48.3K",
-      "pullsCount": 48310,
+      "pullsText": "49.1K",
+      "pullsCount": 49132,
       "tagCount": 8,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -4287,8 +4287,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "60.8K",
-      "pullsCount": 60776,
+      "pullsText": "62.1K",
+      "pullsCount": 62147,
       "tagCount": 9,
       "contextWindow": "1M",
       "contextTokens": 1000000,
@@ -4397,8 +4397,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "50.1K",
-      "pullsCount": 50117,
+      "pullsText": "52.2K",
+      "pullsCount": 52161,
       "tagCount": 7,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -4573,8 +4573,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "107.4K",
-      "pullsCount": 107352,
+      "pullsText": "108.4K",
+      "pullsCount": 108351,
       "tagCount": 7,
       "contextWindow": "488K",
       "contextTokens": 488000,
@@ -4754,7 +4754,7 @@
       "isCloud": true,
       "isLocal": true,
       "pullsText": "30.7M",
-      "pullsCount": 30653405,
+      "pullsCount": 30720908,
       "tagCount": 51,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -4859,8 +4859,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "28.7M",
-      "pullsCount": 28654517,
+      "pullsText": "28.8M",
+      "pullsCount": 28767535,
       "tagCount": 72,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -4977,7 +4977,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "8.1M",
-      "pullsCount": 8072860,
+      "pullsCount": 8089621,
       "tagCount": 35,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -5078,7 +5078,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "9.6M",
-      "pullsCount": 9604075,
+      "pullsCount": 9610888,
       "tagCount": 3,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -5136,7 +5136,7 @@
       "isCloud": true,
       "isLocal": true,
       "pullsText": "3.1M",
-      "pullsCount": 3107564,
+      "pullsCount": 3108399,
       "tagCount": 7,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -5236,7 +5236,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "3M",
-      "pullsCount": 3041059,
+      "pullsCount": 3043737,
       "tagCount": 13,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -5328,7 +5328,7 @@
       "isCloud": true,
       "isLocal": true,
       "pullsText": "2.9M",
-      "pullsCount": 2942802,
+      "pullsCount": 2946849,
       "tagCount": 6,
       "contextWindow": "384K",
       "contextTokens": 384000,
@@ -5418,7 +5418,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "2.3M",
-      "pullsCount": 2286662,
+      "pullsCount": 2289051,
       "tagCount": 4,
       "contextWindow": "198K",
       "contextTokens": 198000,
@@ -5485,7 +5485,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.2M",
-      "pullsCount": 1175095,
+      "pullsCount": 1175930,
       "tagCount": 6,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -5575,7 +5575,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.3M",
-      "pullsCount": 1326646,
+      "pullsCount": 1327415,
       "tagCount": 5,
       "contextWindow": "125K",
       "contextTokens": 125000,
@@ -5656,8 +5656,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "791.6K",
-      "pullsCount": 791636,
+      "pullsText": "792.6K",
+      "pullsCount": 792563,
       "tagCount": 9,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -5766,7 +5766,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.5M",
-      "pullsCount": 1460340,
+      "pullsCount": 1462747,
       "tagCount": 0,
       "contextWindow": "",
       "contextTokens": 0,
@@ -5802,8 +5802,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "729K",
-      "pullsCount": 728951,
+      "pullsText": "733.6K",
+      "pullsCount": 733593,
       "tagCount": 48,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -5944,7 +5944,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.1M",
-      "pullsCount": 1062709,
+      "pullsCount": 1065292,
       "tagCount": 19,
       "contextWindow": "1M",
       "contextTokens": 1000000,
@@ -6032,45 +6032,6 @@
       "defaultSizeText": "18GB - 24GB"
     },
     {
-      "id": "deepseek-v4-pro",
-      "name": "deepseek-v4-pro",
-      "description": "DeepSeek-V4-Pro is a frontier Mixture-of-Experts model with a large context window and three reasoning modes.",
-      "updatedRel": "3mo",
-      "updatedTitle": "August 13, 2026",
-      "updatedIso": "2026-08-13T00:00:00.000Z",
-      "capabilities": [
-        "tools",
-        "thinking"
-      ],
-      "isCloud": true,
-      "isLocal": false,
-      "pullsText": "",
-      "pullsCount": 0,
-      "tagCount": 1,
-      "contextWindow": "1M",
-      "contextTokens": 1000000,
-      "paramSizes": [],
-      "popularRank": 74,
-      "apiSizeGB": 831.4,
-      "tags": [
-        {
-          "tag": "deepseek-v4-pro:cloud",
-          "shortTag": "cloud",
-          "isLatest": false,
-          "isCloud": true,
-          "sizeGB": 0,
-          "minSizeGB": 0,
-          "sizeText": "Cloud",
-          "contextWindow": "1M"
-        }
-      ],
-      "hasLocal": false,
-      "hasCloud": true,
-      "defaultTag": "deepseek-v4-pro:cloud",
-      "defaultSizeGB": 831.4,
-      "defaultSizeText": "Cloud"
-    },
-    {
       "id": "lfm2.5",
       "name": "lfm2.5",
       "description": "LFM2.5-8B-A1B, an edge model built for fast, reliable tool calling on consumer hardware.",
@@ -6083,8 +6044,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "433.2K",
-      "pullsCount": 433240,
+      "pullsText": "435.9K",
+      "pullsCount": 435895,
       "tagCount": 10,
       "contextWindow": "125K",
       "contextTokens": 125000,
@@ -6092,7 +6053,7 @@
         "8b",
         "24b"
       ],
-      "popularRank": 75,
+      "popularRank": 74,
       "tags": [
         {
           "tag": "lfm2.5:8b",
@@ -6172,6 +6133,45 @@
       "defaultSizeText": "5.2GB"
     },
     {
+      "id": "deepseek-v4-pro",
+      "name": "deepseek-v4-pro",
+      "description": "DeepSeek-V4-Pro is a frontier Mixture-of-Experts model with a large context window and three reasoning modes.",
+      "updatedRel": "3mo",
+      "updatedTitle": "August 13, 2026",
+      "updatedIso": "2026-08-13T00:00:00.000Z",
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "isCloud": true,
+      "isLocal": false,
+      "pullsText": "",
+      "pullsCount": 0,
+      "tagCount": 1,
+      "contextWindow": "1M",
+      "contextTokens": 1000000,
+      "paramSizes": [],
+      "popularRank": 75,
+      "apiSizeGB": 831.4,
+      "tags": [
+        {
+          "tag": "deepseek-v4-pro:cloud",
+          "shortTag": "cloud",
+          "isLatest": false,
+          "isCloud": true,
+          "sizeGB": 0,
+          "minSizeGB": 0,
+          "sizeText": "Cloud",
+          "contextWindow": "1M"
+        }
+      ],
+      "hasLocal": false,
+      "hasCloud": true,
+      "defaultTag": "deepseek-v4-pro:cloud",
+      "defaultSizeGB": 831.4,
+      "defaultSizeText": "Cloud"
+    },
+    {
       "id": "medgemma",
       "name": "medgemma",
       "description": "MedGemma is a collection of Gemma 3 variants that are trained for performance on medical text and image comprehension.",
@@ -6183,8 +6183,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "517.6K",
-      "pullsCount": 517634,
+      "pullsText": "518.8K",
+      "pullsCount": 518752,
       "tagCount": 9,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -6325,8 +6325,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "454.1K",
-      "pullsCount": 454146,
+      "pullsText": "454.8K",
+      "pullsCount": 454793,
       "tagCount": 5,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -6404,8 +6404,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "552K",
-      "pullsCount": 551995,
+      "pullsText": "552.6K",
+      "pullsCount": 552626,
       "tagCount": 5,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -6484,8 +6484,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "506.8K",
-      "pullsCount": 506770,
+      "pullsText": "507.7K",
+      "pullsCount": 507668,
       "tagCount": 15,
       "contextWindow": "64K",
       "contextTokens": 64000,
@@ -6584,8 +6584,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "255.1K",
-      "pullsCount": 255076,
+      "pullsText": "255.8K",
+      "pullsCount": 255836,
       "tagCount": 5,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -6652,85 +6652,6 @@
       "defaultSizeText": "3.3GB"
     },
     {
-      "id": "devstral-2",
-      "name": "devstral-2",
-      "description": "123B model that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
-      "updatedRel": "12mo",
-      "updatedTitle": "December 12, 2025",
-      "updatedIso": "2025-12-12T00:00:00.000Z",
-      "capabilities": [
-        "tools"
-      ],
-      "isCloud": false,
-      "isLocal": true,
-      "pullsText": "398.4K",
-      "pullsCount": 398365,
-      "tagCount": 5,
-      "contextWindow": "256K",
-      "contextTokens": 256000,
-      "paramSizes": [
-        "123b"
-      ],
-      "popularRank": 82,
-      "tags": [
-        {
-          "tag": "devstral-2:123b",
-          "shortTag": "123b",
-          "isLatest": true,
-          "isCloud": false,
-          "sizeGB": 75,
-          "minSizeGB": 75,
-          "sizeText": "75GB",
-          "contextWindow": "256K"
-        },
-        {
-          "tag": "devstral-2:latest",
-          "shortTag": "latest",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 75,
-          "minSizeGB": 75,
-          "sizeText": "75GB",
-          "contextWindow": "256K"
-        },
-        {
-          "tag": "devstral-2:123b-instruct-2512-q4_K_M",
-          "shortTag": "123b-instruct-2512-q4_K_M",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 75,
-          "minSizeGB": 75,
-          "sizeText": "75GB",
-          "contextWindow": "256K"
-        },
-        {
-          "tag": "devstral-2:123b-instruct-2512-q8_0",
-          "shortTag": "123b-instruct-2512-q8_0",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 133,
-          "minSizeGB": 133,
-          "sizeText": "133GB",
-          "contextWindow": "256K"
-        },
-        {
-          "tag": "devstral-2:123b-instruct-2512-fp16",
-          "shortTag": "123b-instruct-2512-fp16",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 250,
-          "minSizeGB": 250,
-          "sizeText": "250GB",
-          "contextWindow": "256K"
-        }
-      ],
-      "hasLocal": true,
-      "hasCloud": false,
-      "defaultTag": "devstral-2:123b",
-      "defaultSizeGB": 75,
-      "defaultSizeText": "75GB"
-    },
-    {
       "id": "nemotron-3-ultra",
       "name": "nemotron-3-ultra",
       "description": "NVIDIA Nemotron 3 Ultra is built for high-throughput reasoning and long-running agent workflows.",
@@ -6749,7 +6670,7 @@
       "contextWindow": "256K",
       "contextTokens": 256000,
       "paramSizes": [],
-      "popularRank": 83,
+      "popularRank": 82,
       "tags": [
         {
           "tag": "nemotron-3-ultra:cloud",
@@ -6781,15 +6702,15 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "334.2K",
-      "pullsCount": 334170,
+      "pullsText": "334.8K",
+      "pullsCount": 334750,
       "tagCount": 10,
       "contextWindow": "64K",
       "contextTokens": 64000,
       "paramSizes": [
         "32b"
       ],
-      "popularRank": 84,
+      "popularRank": 83,
       "tags": [
         {
           "tag": "olmo-3.1:32b",
@@ -6891,15 +6812,15 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "198.3K",
-      "pullsCount": 198258,
+      "pullsText": "199.4K",
+      "pullsCount": 199415,
       "tagCount": 9,
       "contextWindow": "256K",
       "contextTokens": 256000,
       "paramSizes": [
         "30b"
       ],
-      "popularRank": 85,
+      "popularRank": 84,
       "tags": [
         {
           "tag": "nemotron-cascade-2:30b",
@@ -7000,15 +6921,15 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "123.5K",
-      "pullsCount": 123476,
+      "pullsText": "124.8K",
+      "pullsCount": 124810,
       "tagCount": 13,
       "contextWindow": "256K",
       "contextTokens": 256000,
       "paramSizes": [
         "1b"
       ],
-      "popularRank": 86,
+      "popularRank": 85,
       "tags": [
         {
           "tag": "minicpm-v4.6:1b",
@@ -7109,15 +7030,15 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "243.4K",
-      "pullsCount": 243446,
+      "pullsText": "244.2K",
+      "pullsCount": 244242,
       "tagCount": 4,
       "contextWindow": "32K",
       "contextTokens": 32000,
       "paramSizes": [
         "270m"
       ],
-      "popularRank": 87,
+      "popularRank": 86,
       "tags": [
         {
           "tag": "functiongemma:270m",
@@ -7178,15 +7099,15 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "93.8K",
-      "pullsCount": 93757,
+      "pullsText": "94.5K",
+      "pullsCount": 94544,
       "tagCount": 13,
       "contextWindow": "40K",
       "contextTokens": 40000,
       "paramSizes": [
         "8b"
       ],
-      "popularRank": 88,
+      "popularRank": 87,
       "tags": [
         {
           "tag": "minicpm-v4.5:8b",
@@ -7279,7 +7200,7 @@
       "id": "granite4.1-guardian",
       "name": "granite4.1-guardian",
       "description": "Granite Guardian 4.1 is a specialized safety and judging model from IBM Research that evaluates whether LLM prompts and responses meet specified harm criteria.",
-      "updatedRel": "5mo",
+      "updatedRel": "6mo",
       "updatedTitle": "June 10, 2026",
       "updatedIso": "2026-06-10T00:00:00.000Z",
       "capabilities": [
@@ -7288,15 +7209,15 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "64K",
-      "pullsCount": 64033,
+      "pullsText": "64.7K",
+      "pullsCount": 64720,
       "tagCount": 16,
       "contextWindow": "128K",
       "contextTokens": 128000,
       "paramSizes": [
         "8b"
       ],
-      "popularRank": 89,
+      "popularRank": 88,
       "tags": [
         {
           "tag": "granite4.1-guardian:8b",
@@ -7408,13 +7329,13 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "60.7K",
-      "pullsCount": 60669,
+      "pullsText": "61.5K",
+      "pullsCount": 61489,
       "tagCount": 7,
       "contextWindow": "128K",
       "contextTokens": 128000,
       "paramSizes": [],
-      "popularRank": 90,
+      "popularRank": 89,
       "tags": [
         {
           "tag": "laguna-xs.2:latest",
@@ -7496,8 +7417,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "95.7M",
-      "pullsCount": 95731704,
+      "pullsText": "95.8M",
+      "pullsCount": 95763599,
       "tagCount": 35,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -7510,7 +7431,7 @@
         "70b",
         "671b"
       ],
-      "popularRank": 91,
+      "popularRank": 90,
       "tags": [
         {
           "tag": "deepseek-r1:8b",
@@ -7612,7 +7533,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "121.7M",
-      "pullsCount": 121685673,
+      "pullsCount": 121712411,
       "tagCount": 93,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -7621,7 +7542,7 @@
         "70b",
         "405b"
       ],
-      "popularRank": 92,
+      "popularRank": 91,
       "tags": [
         {
           "tag": "llama3.1:8b",
@@ -7703,7 +7624,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "89.2M",
-      "pullsCount": 89156513,
+      "pullsCount": 89217218,
       "tagCount": 63,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -7711,7 +7632,7 @@
         "1b",
         "3b"
       ],
-      "popularRank": 93,
+      "popularRank": 92,
       "tags": [
         {
           "tag": "llama3.2:3b",
@@ -7803,8 +7724,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "45.9M",
-      "pullsCount": 45945823,
+      "pullsText": "46.1M",
+      "pullsCount": 46057594,
       "tagCount": 58,
       "contextWindow": "40K",
       "contextTokens": 40000,
@@ -7818,7 +7739,7 @@
         "32b",
         "235b"
       ],
-      "popularRank": 94,
+      "popularRank": 93,
       "tags": [
         {
           "tag": "qwen3:8b",
@@ -7919,13 +7840,13 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "100.3M",
-      "pullsCount": 100323378,
+      "pullsText": "100.4M",
+      "pullsCount": 100385066,
       "tagCount": 3,
       "contextWindow": "2K",
       "contextTokens": 2000,
       "paramSizes": [],
-      "popularRank": 95,
+      "popularRank": 94,
       "tags": [
         {
           "tag": "nomic-embed-text:v1.5",
@@ -7976,8 +7897,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "42.4M",
-      "pullsCount": 42430749,
+      "pullsText": "42.5M",
+      "pullsCount": 42456577,
       "tagCount": 29,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -7988,7 +7909,7 @@
         "12b",
         "27b"
       ],
-      "popularRank": 96,
+      "popularRank": 95,
       "tags": [
         {
           "tag": "gemma3:4b",
@@ -8069,8 +7990,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "48.9M",
-      "pullsCount": 48934919,
+      "pullsText": "49.1M",
+      "pullsCount": 49122602,
       "tagCount": 133,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -8083,7 +8004,7 @@
         "32b",
         "72b"
       ],
-      "popularRank": 97,
+      "popularRank": 96,
       "tags": [
         {
           "tag": "qwen2.5:7b",
@@ -8186,7 +8107,7 @@
       "isCloud": true,
       "isLocal": true,
       "pullsText": "16.3M",
-      "pullsCount": 16321490,
+      "pullsCount": 16347154,
       "tagCount": 5,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -8194,8 +8115,8 @@
         "20b",
         "120b"
       ],
-      "popularRank": 98,
-      "apiSizeGB": 12.8,
+      "popularRank": 97,
+      "apiSizeGB": 60.8,
       "tags": [
         {
           "tag": "gpt-oss:20b",
@@ -8255,7 +8176,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "38.3M",
-      "pullsCount": 38258003,
+      "pullsCount": 38266586,
       "tagCount": 94,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -8264,7 +8185,7 @@
         "9b",
         "27b"
       ],
-      "popularRank": 99,
+      "popularRank": 98,
       "tags": [
         {
           "tag": "gemma2:9b",
@@ -8346,7 +8267,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "11.7M",
-      "pullsCount": 11706445,
+      "pullsCount": 11729743,
       "tagCount": 9,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -8354,7 +8275,7 @@
         "30b",
         "480b"
       ],
-      "popularRank": 100,
+      "popularRank": 99,
       "tags": [
         {
           "tag": "qwen3-coder:30b",
@@ -8446,7 +8367,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "24.9M",
-      "pullsCount": 24877961,
+      "pullsCount": 24927029,
       "tagCount": 199,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -8458,7 +8379,7 @@
         "14b",
         "32b"
       ],
-      "popularRank": 101,
+      "popularRank": 100,
       "tags": [
         {
           "tag": "qwen2.5-coder:7b",
@@ -8551,8 +8472,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "7.7M",
-      "pullsCount": 7743423,
+      "pullsText": "7.8M",
+      "pullsCount": 7768132,
       "tagCount": 57,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -8564,7 +8485,7 @@
         "32b",
         "235b"
       ],
-      "popularRank": 102,
+      "popularRank": 101,
       "tags": [
         {
           "tag": "qwen3-vl:8b",
@@ -8654,7 +8575,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "26.1M",
-      "pullsCount": 26086743,
+      "pullsCount": 26092127,
       "tagCount": 68,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -8662,7 +8583,7 @@
         "8b",
         "70b"
       ],
-      "popularRank": 103,
+      "popularRank": 102,
       "tags": [
         {
           "tag": "llama3:8b",
@@ -8734,14 +8655,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "34.4M",
-      "pullsCount": 34415628,
+      "pullsCount": 34425284,
       "tagCount": 84,
       "contextWindow": "32K",
       "contextTokens": 32000,
       "paramSizes": [
         "7b"
       ],
-      "popularRank": 104,
+      "popularRank": 103,
       "tags": [
         {
           "tag": "mistral:7b",
@@ -8831,7 +8752,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "18.5M",
-      "pullsCount": 18456792,
+      "pullsCount": 18460409,
       "tagCount": 72,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -8839,7 +8760,7 @@
         "3.8b",
         "14b"
       ],
-      "popularRank": 105,
+      "popularRank": 104,
       "tags": [
         {
           "tag": "phi3:3.8b",
@@ -8921,7 +8842,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "5M",
-      "pullsCount": 5029162,
+      "pullsCount": 5046962,
       "tagCount": 12,
       "contextWindow": "40K",
       "contextTokens": 40000,
@@ -8930,7 +8851,7 @@
         "4b",
         "8b"
       ],
-      "popularRank": 106,
+      "popularRank": 105,
       "tags": [
         {
           "tag": "qwen3-embedding:8b",
@@ -9012,14 +8933,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "17.8M",
-      "pullsCount": 17781438,
+      "pullsCount": 17810896,
       "tagCount": 4,
       "contextWindow": "",
       "contextTokens": 0,
       "paramSizes": [
         "335m"
       ],
-      "popularRank": 107,
+      "popularRank": 106,
       "tags": [
         {
           "tag": "mxbai-embed-large:335m",
@@ -9081,7 +9002,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "6.9M",
-      "pullsCount": 6866589,
+      "pullsCount": 6888813,
       "tagCount": 17,
       "contextWindow": "125K",
       "contextTokens": 125000,
@@ -9091,7 +9012,7 @@
         "32b",
         "72b"
       ],
-      "popularRank": 108,
+      "popularRank": 107,
       "tags": [
         {
           "tag": "qwen2.5vl:7b",
@@ -9161,14 +9082,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "7.9M",
-      "pullsCount": 7858410,
+      "pullsCount": 7862262,
       "tagCount": 5,
       "contextWindow": "16K",
       "contextTokens": 16000,
       "paramSizes": [
         "14b"
       ],
-      "popularRank": 109,
+      "popularRank": 108,
       "tags": [
         {
           "tag": "phi4:14b",
@@ -9240,7 +9161,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "15.5M",
-      "pullsCount": 15527634,
+      "pullsCount": 15532892,
       "tagCount": 98,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -9249,7 +9170,7 @@
         "13b",
         "34b"
       ],
-      "popularRank": 110,
+      "popularRank": 109,
       "tags": [
         {
           "tag": "llava:7b",
@@ -9321,14 +9242,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "9.3M",
-      "pullsCount": 9291429,
+      "pullsCount": 9342715,
       "tagCount": 3,
       "contextWindow": "8K",
       "contextTokens": 8000,
       "paramSizes": [
         "567m"
       ],
-      "popularRank": 111,
+      "popularRank": 110,
       "tags": [
         {
           "tag": "bge-m3:567m",
@@ -9380,14 +9301,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "3.1M",
-      "pullsCount": 3075243,
+      "pullsCount": 3081962,
       "tagCount": 5,
       "contextWindow": "2K",
       "contextTokens": 2000,
       "paramSizes": [
         "300m"
       ],
-      "popularRank": 112,
+      "popularRank": 111,
       "tags": [
         {
           "tag": "embeddinggemma:300m",
@@ -9459,7 +9380,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "5.7M",
-      "pullsCount": 5699510,
+      "pullsCount": 5701930,
       "tagCount": 9,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -9467,7 +9388,7 @@
         "11b",
         "90b"
       ],
-      "popularRank": 113,
+      "popularRank": 112,
       "tags": [
         {
           "tag": "llama3.2-vision:11b",
@@ -9557,7 +9478,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "8.5M",
-      "pullsCount": 8518565,
+      "pullsCount": 8522124,
       "tagCount": 102,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -9565,7 +9486,7 @@
         "2b",
         "7b"
       ],
-      "popularRank": 114,
+      "popularRank": 113,
       "tags": [
         {
           "tag": "gemma:7b",
@@ -9647,14 +9568,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "5.8M",
-      "pullsCount": 5836657,
+      "pullsCount": 5841821,
       "tagCount": 17,
       "contextWindow": "32K",
       "contextTokens": 32000,
       "paramSizes": [
         "8b"
       ],
-      "popularRank": 115,
+      "popularRank": 114,
       "tags": [
         {
           "tag": "minicpm-v:8b",
@@ -9754,7 +9675,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "8.5M",
-      "pullsCount": 8470308,
+      "pullsCount": 8479147,
       "tagCount": 379,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -9768,7 +9689,7 @@
         "72b",
         "110b"
       ],
-      "popularRank": 116,
+      "popularRank": 115,
       "tags": [
         {
           "tag": "qwen:4b",
@@ -9871,7 +9792,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.7M",
-      "pullsCount": 1717248,
+      "pullsCount": 1721147,
       "tagCount": 13,
       "contextWindow": "256K",
       "contextTokens": 256000,
@@ -9880,7 +9801,7 @@
         "8b",
         "14b"
       ],
-      "popularRank": 117,
+      "popularRank": 116,
       "tags": [
         {
           "tag": "ministral-3:8b",
@@ -9960,14 +9881,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "4.3M",
-      "pullsCount": 4302306,
+      "pullsCount": 4303818,
       "tagCount": 5,
       "contextWindow": "128K",
       "contextTokens": 128000,
       "paramSizes": [
         "8b"
       ],
-      "popularRank": 118,
+      "popularRank": 117,
       "tags": [
         {
           "tag": "dolphin3:8b",
@@ -10039,7 +9960,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "6.4M",
-      "pullsCount": 6434817,
+      "pullsCount": 6438480,
       "tagCount": 97,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -10049,7 +9970,7 @@
         "7b",
         "72b"
       ],
-      "popularRank": 119,
+      "popularRank": 118,
       "tags": [
         {
           "tag": "qwen2:7b",
@@ -10121,14 +10042,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "4.5M",
-      "pullsCount": 4538449,
+      "pullsCount": 4542197,
       "tagCount": 14,
       "contextWindow": "128K",
       "contextTokens": 128000,
       "paramSizes": [
         "70b"
       ],
-      "popularRank": 120,
+      "popularRank": 119,
       "tags": [
         {
           "tag": "llama3.3:70b",
@@ -10230,14 +10151,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "5.8M",
-      "pullsCount": 5837033,
+      "pullsCount": 5840714,
       "tagCount": 17,
       "contextWindow": "1000K",
       "contextTokens": 1000000,
       "paramSizes": [
         "12b"
       ],
-      "popularRank": 121,
+      "popularRank": 120,
       "tags": [
         {
           "tag": "mistral-nemo:12b",
@@ -10337,14 +10258,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "3.9M",
-      "pullsCount": 3877258,
+      "pullsCount": 3877815,
       "tagCount": 5,
       "contextWindow": "160K",
       "contextTokens": 160000,
       "paramSizes": [
         "671b"
       ],
-      "popularRank": 122,
+      "popularRank": 121,
       "tags": [
         {
           "tag": "deepseek-v3:671b",
@@ -10414,7 +10335,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "3.8M",
-      "pullsCount": 3806788,
+      "pullsCount": 3807625,
       "tagCount": 9,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -10422,7 +10343,7 @@
         "7b",
         "13b"
       ],
-      "popularRank": 123,
+      "popularRank": 122,
       "tags": [
         {
           "tag": "olmo2:7b",
@@ -10515,14 +10436,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "2.6M",
-      "pullsCount": 2571225,
+      "pullsCount": 2574707,
       "tagCount": 5,
       "contextWindow": "128K",
       "contextTokens": 128000,
       "paramSizes": [
         "24b"
       ],
-      "popularRank": 124,
+      "popularRank": 123,
       "tags": [
         {
           "tag": "mistral-small3.2:24b",
@@ -10594,7 +10515,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "2.6M",
-      "pullsCount": 2588485,
+      "pullsCount": 2589443,
       "tagCount": 11,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -10602,7 +10523,7 @@
         "e2b",
         "e4b"
       ],
-      "popularRank": 125,
+      "popularRank": 124,
       "tags": [
         {
           "tag": "gemma3n:e4b",
@@ -10692,7 +10613,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "8.7M",
-      "pullsCount": 8709439,
+      "pullsCount": 8720951,
       "tagCount": 199,
       "contextWindow": "16K",
       "contextTokens": 16000,
@@ -10702,7 +10623,7 @@
         "34b",
         "70b"
       ],
-      "popularRank": 126,
+      "popularRank": 125,
       "tags": [
         {
           "tag": "codellama:7b",
@@ -10804,7 +10725,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "4.3M",
-      "pullsCount": 4291226,
+      "pullsCount": 4294692,
       "tagCount": 49,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -10813,7 +10734,7 @@
         "360m",
         "1.7b"
       ],
-      "popularRank": 127,
+      "popularRank": 126,
       "tags": [
         {
           "tag": "smollm2:1.7b",
@@ -10893,14 +10814,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "7M",
-      "pullsCount": 7004054,
+      "pullsCount": 7010880,
       "tagCount": 36,
       "contextWindow": "2K",
       "contextTokens": 2000,
       "paramSizes": [
         "1.1b"
       ],
-      "popularRank": 128,
+      "popularRank": 127,
       "tags": [
         {
           "tag": "tinyllama:1.1b",
@@ -10971,8 +10892,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "1.6M",
-      "pullsCount": 1648088,
+      "pullsText": "1.7M",
+      "pullsCount": 1650422,
       "tagCount": 17,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -10981,7 +10902,7 @@
         "1b",
         "3b"
       ],
-      "popularRank": 129,
+      "popularRank": 128,
       "tags": [
         {
           "tag": "granite4:latest",
@@ -11051,7 +10972,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "7.7M",
-      "pullsCount": 7699011,
+      "pullsCount": 7702338,
       "tagCount": 102,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -11060,7 +10981,7 @@
         "13b",
         "70b"
       ],
-      "popularRank": 130,
+      "popularRank": 129,
       "tags": [
         {
           "tag": "llama2:7b",
@@ -11142,7 +11063,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "3.1M",
-      "pullsCount": 3129308,
+      "pullsCount": 3131213,
       "tagCount": 33,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -11150,7 +11071,7 @@
         "1b",
         "3b"
       ],
-      "popularRank": 131,
+      "popularRank": 130,
       "tags": [
         {
           "tag": "granite3.1-moe:3b",
@@ -11242,7 +11163,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "2.2M",
-      "pullsCount": 2193763,
+      "pullsCount": 2195324,
       "tagCount": 20,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -11253,7 +11174,7 @@
         "32b",
         "70b"
       ],
-      "popularRank": 132,
+      "popularRank": 131,
       "tags": [
         {
           "tag": "cogito:8b",
@@ -11333,7 +11254,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "2.7M",
-      "pullsCount": 2699649,
+      "pullsCount": 2701229,
       "tagCount": 17,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -11343,7 +11264,7 @@
         "7b",
         "10b"
       ],
-      "popularRank": 133,
+      "popularRank": 132,
       "tags": [
         {
           "tag": "falcon3:7b",
@@ -11415,7 +11336,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "3.2M",
-      "pullsCount": 3213199,
+      "pullsCount": 3214298,
       "tagCount": 21,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -11423,7 +11344,7 @@
         "22b",
         "24b"
       ],
-      "popularRank": 134,
+      "popularRank": 133,
       "tags": [
         {
           "tag": "mistral-small:24b",
@@ -11513,7 +11434,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "5M",
-      "pullsCount": 5003116,
+      "pullsCount": 5008463,
       "tagCount": 102,
       "contextWindow": "16K",
       "contextTokens": 16000,
@@ -11522,7 +11443,7 @@
         "6.7b",
         "33b"
       ],
-      "popularRank": 135,
+      "popularRank": 134,
       "tags": [
         {
           "tag": "deepseek-coder:1.3b",
@@ -11604,12 +11525,12 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "2.3M",
-      "pullsCount": 2298693,
+      "pullsCount": 2301589,
       "tagCount": 3,
       "contextWindow": "256K",
       "contextTokens": 256000,
       "paramSizes": [],
-      "popularRank": 136,
+      "popularRank": 135,
       "tags": [
         {
           "tag": "qwen3-coder-next:latest",
@@ -11662,7 +11583,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "2M",
-      "pullsCount": 1955767,
+      "pullsCount": 1957154,
       "tagCount": 11,
       "contextWindow": "10M",
       "contextTokens": 10000000,
@@ -11670,7 +11591,7 @@
         "16x17b",
         "128x17b"
       ],
-      "popularRank": 137,
+      "popularRank": 136,
       "tags": [
         {
           "tag": "llama4:16x17b",
@@ -11740,7 +11661,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "3.5M",
-      "pullsCount": 3467377,
+      "pullsCount": 3470741,
       "tagCount": 64,
       "contextWindow": "160K",
       "contextTokens": 160000,
@@ -11748,7 +11669,7 @@
         "16b",
         "236b"
       ],
-      "popularRank": 138,
+      "popularRank": 137,
       "tags": [
         {
           "tag": "deepseek-coder-v2:16b",
@@ -11830,7 +11751,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "4.1M",
-      "pullsCount": 4055440,
+      "pullsCount": 4060192,
       "tagCount": 10,
       "contextWindow": "",
       "contextTokens": 0,
@@ -11838,7 +11759,7 @@
         "22m",
         "33m"
       ],
-      "popularRank": 139,
+      "popularRank": 138,
       "tags": [
         {
           "tag": "all-minilm:22m",
@@ -11918,14 +11839,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.8M",
-      "pullsCount": 1757377,
+      "pullsCount": 1758287,
       "tagCount": 9,
       "contextWindow": "32K",
       "contextTokens": 32000,
       "paramSizes": [
         "14b"
       ],
-      "popularRank": 140,
+      "popularRank": 139,
       "tags": [
         {
           "tag": "phi4-reasoning:14b",
@@ -12017,14 +11938,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.9M",
-      "pullsCount": 1943570,
+      "pullsCount": 1949680,
       "tagCount": 5,
       "contextWindow": "128K",
       "contextTokens": 128000,
       "paramSizes": [
         "3.8b"
       ],
-      "popularRank": 141,
+      "popularRank": 140,
       "tags": [
         {
           "tag": "phi4-mini:3.8b",
@@ -12096,14 +12017,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "2.3M",
-      "pullsCount": 2334641,
+      "pullsCount": 2335105,
       "tagCount": 8,
       "contextWindow": "40K",
       "contextTokens": 40000,
       "paramSizes": [
         "32b"
       ],
-      "popularRank": 142,
+      "popularRank": 141,
       "tags": [
         {
           "tag": "qwq:32b",
@@ -12206,14 +12127,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.5M",
-      "pullsCount": 1509527,
+      "pullsCount": 1510007,
       "tagCount": 5,
       "contextWindow": "39K",
       "contextTokens": 39000,
       "paramSizes": [
         "24b"
       ],
-      "popularRank": 143,
+      "popularRank": 142,
       "tags": [
         {
           "tag": "magistral:24b",
@@ -12283,7 +12204,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "3.4M",
-      "pullsCount": 3392741,
+      "pullsCount": 3395668,
       "tagCount": 85,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -12291,7 +12212,7 @@
         "2b",
         "7b"
       ],
-      "popularRank": 144,
+      "popularRank": 143,
       "tags": [
         {
           "tag": "codegemma:7b",
@@ -12363,7 +12284,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "3.3M",
-      "pullsCount": 3264755,
+      "pullsCount": 3266805,
       "tagCount": 16,
       "contextWindow": "",
       "contextTokens": 0,
@@ -12374,7 +12295,7 @@
         "137m",
         "335m"
       ],
-      "popularRank": 145,
+      "popularRank": 144,
       "tags": [
         {
           "tag": "snowflake-arctic-embed:335m",
@@ -12484,7 +12405,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "2.5M",
-      "pullsCount": 2531992,
+      "pullsCount": 2539004,
       "tagCount": 94,
       "contextWindow": "2K",
       "contextTokens": 2000,
@@ -12493,7 +12414,7 @@
         "360m",
         "1.7b"
       ],
-      "popularRank": 146,
+      "popularRank": 145,
       "tags": [
         {
           "tag": "smollm:1.7b",
@@ -12573,7 +12494,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "3.1M",
-      "pullsCount": 3141392,
+      "pullsCount": 3143853,
       "tagCount": 67,
       "contextWindow": "16K",
       "contextTokens": 16000,
@@ -12582,7 +12503,7 @@
         "7b",
         "15b"
       ],
-      "popularRank": 147,
+      "popularRank": 146,
       "tags": [
         {
           "tag": "starcoder2:3b",
@@ -12653,15 +12574,15 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "737.2K",
-      "pullsCount": 737205,
+      "pullsText": "738.3K",
+      "pullsCount": 738283,
       "tagCount": 3,
       "contextWindow": "8K",
       "contextTokens": 8000,
       "paramSizes": [
         "3b"
       ],
-      "popularRank": 148,
+      "popularRank": 147,
       "tags": [
         {
           "tag": "deepseek-ocr:3b",
@@ -12713,14 +12634,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.2M",
-      "pullsCount": 1201084,
+      "pullsCount": 1202013,
       "tagCount": 5,
       "contextWindow": "128K",
       "contextTokens": 128000,
       "paramSizes": [
         "24b"
       ],
-      "popularRank": 149,
+      "popularRank": 148,
       "tags": [
         {
           "tag": "devstral:24b",
@@ -12792,7 +12713,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "3M",
-      "pullsCount": 3008809,
+      "pullsCount": 3011087,
       "tagCount": 70,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -12800,7 +12721,7 @@
         "8x7b",
         "8x22b"
       ],
-      "popularRank": 150,
+      "popularRank": 149,
       "tags": [
         {
           "tag": "mixtral:8x7b",
@@ -12882,14 +12803,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "2.4M",
-      "pullsCount": 2355155,
+      "pullsCount": 2355759,
       "tagCount": 4,
       "contextWindow": "8K",
       "contextTokens": 8000,
       "paramSizes": [
         "8b"
       ],
-      "popularRank": 151,
+      "popularRank": 150,
       "tags": [
         {
           "tag": "llava-llama3:8b",
@@ -12951,14 +12872,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "2.3M",
-      "pullsCount": 2313518,
+      "pullsCount": 2316801,
       "tagCount": 18,
       "contextWindow": "2K",
       "contextTokens": 2000,
       "paramSizes": [
         "1.8b"
       ],
-      "popularRank": 152,
+      "popularRank": 151,
       "tags": [
         {
           "tag": "moondream:1.8b",
@@ -13050,7 +12971,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.2M",
-      "pullsCount": 1193307,
+      "pullsCount": 1194685,
       "tagCount": 3,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -13058,7 +12979,7 @@
         "2b",
         "8b"
       ],
-      "popularRank": 153,
+      "popularRank": 152,
       "tags": [
         {
           "tag": "granite3.3:8b",
@@ -13108,7 +13029,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "3.2M",
-      "pullsCount": 3234273,
+      "pullsCount": 3236881,
       "tagCount": 119,
       "contextWindow": "2K",
       "contextTokens": 2000,
@@ -13118,7 +13039,7 @@
         "13b",
         "70b"
       ],
-      "popularRank": 154,
+      "popularRank": 153,
       "tags": [
         {
           "tag": "orca-mini:3b",
@@ -13190,7 +13111,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.9M",
-      "pullsCount": 1867306,
+      "pullsCount": 1869821,
       "tagCount": 65,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -13200,7 +13121,7 @@
         "70b",
         "405b"
       ],
-      "popularRank": 155,
+      "popularRank": 154,
       "tags": [
         {
           "tag": "hermes3:8b",
@@ -13270,7 +13191,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "2.3M",
-      "pullsCount": 2283732,
+      "pullsCount": 2285592,
       "tagCount": 53,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -13278,7 +13199,7 @@
         "8b",
         "70b"
       ],
-      "popularRank": 156,
+      "popularRank": 155,
       "tags": [
         {
           "tag": "dolphin-llama3:8b",
@@ -13358,14 +13279,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.3M",
-      "pullsCount": 1282367,
+      "pullsCount": 1282692,
       "tagCount": 5,
       "contextWindow": "128K",
       "contextTokens": 128000,
       "paramSizes": [
         "1.5b"
       ],
-      "popularRank": 157,
+      "popularRank": 156,
       "tags": [
         {
           "tag": "deepscaler:1.5b",
@@ -13437,15 +13358,15 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "773K",
-      "pullsCount": 773026,
+      "pullsText": "773.7K",
+      "pullsCount": 773733,
       "tagCount": 7,
       "contextWindow": "160K",
       "contextTokens": 160000,
       "paramSizes": [
         "671b"
       ],
-      "popularRank": 158,
+      "popularRank": 157,
       "tags": [
         {
           "tag": "deepseek-v3.1:671b",
@@ -13538,14 +13459,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.1M",
-      "pullsCount": 1065546,
+      "pullsCount": 1071434,
       "tagCount": 5,
       "contextWindow": "128K",
       "contextTokens": 128000,
       "paramSizes": [
         "24b"
       ],
-      "popularRank": 159,
+      "popularRank": 158,
       "tags": [
         {
           "tag": "mistral-small3.1:24b",
@@ -13615,7 +13536,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "2.8M",
-      "pullsCount": 2799782,
+      "pullsCount": 2801079,
       "tagCount": 34,
       "contextWindow": "2K",
       "contextTokens": 2000,
@@ -13623,7 +13544,7 @@
         "7b",
         "70b"
       ],
-      "popularRank": 160,
+      "popularRank": 159,
       "tags": [
         {
           "tag": "llama2-uncensored:7b",
@@ -13713,7 +13634,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.2M",
-      "pullsCount": 1203139,
+      "pullsCount": 1203790,
       "tagCount": 15,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -13721,7 +13642,7 @@
         "7b",
         "32b"
       ],
-      "popularRank": 161,
+      "popularRank": 160,
       "tags": [
         {
           "tag": "openthinker:7b",
@@ -13811,7 +13732,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1M",
-      "pullsCount": 1015722,
+      "pullsCount": 1016734,
       "tagCount": 9,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -13819,7 +13740,7 @@
         "1.5b",
         "14b"
       ],
-      "popularRank": 162,
+      "popularRank": 161,
       "tags": [
         {
           "tag": "deepcoder:14b",
@@ -13899,86 +13820,6 @@
       "defaultSizeText": "9.0GB"
     },
     {
-      "id": "granite-code",
-      "name": "granite-code",
-      "description": "A family of open foundation models by IBM for Code Intelligence",
-      "updatedRel": "2y",
-      "updatedTitle": "September 3, 2024",
-      "updatedIso": "2024-09-03T00:00:00.000Z",
-      "capabilities": [],
-      "isCloud": false,
-      "isLocal": true,
-      "pullsText": "1.8M",
-      "pullsCount": 1794684,
-      "tagCount": 162,
-      "contextWindow": "125K",
-      "contextTokens": 125000,
-      "paramSizes": [
-        "3b",
-        "8b",
-        "20b",
-        "34b"
-      ],
-      "popularRank": 163,
-      "tags": [
-        {
-          "tag": "granite-code:3b",
-          "shortTag": "3b",
-          "isLatest": true,
-          "isCloud": false,
-          "sizeGB": 2,
-          "minSizeGB": 2,
-          "sizeText": "2.0GB",
-          "contextWindow": "125K"
-        },
-        {
-          "tag": "granite-code:latest",
-          "shortTag": "latest",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 2,
-          "minSizeGB": 2,
-          "sizeText": "2.0GB",
-          "contextWindow": "125K"
-        },
-        {
-          "tag": "granite-code:8b",
-          "shortTag": "8b",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 4.6,
-          "minSizeGB": 4.6,
-          "sizeText": "4.6GB",
-          "contextWindow": "125K"
-        },
-        {
-          "tag": "granite-code:20b",
-          "shortTag": "20b",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 12,
-          "minSizeGB": 12,
-          "sizeText": "12GB",
-          "contextWindow": "8K"
-        },
-        {
-          "tag": "granite-code:34b",
-          "shortTag": "34b",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 19,
-          "minSizeGB": 19,
-          "sizeText": "19GB",
-          "contextWindow": "8K"
-        }
-      ],
-      "hasLocal": true,
-      "hasCloud": false,
-      "defaultTag": "granite-code:3b",
-      "defaultSizeGB": 2,
-      "defaultSizeText": "2.0GB"
-    },
-    {
       "id": "sqlcoder",
       "name": "sqlcoder",
       "description": "SQLCoder is a code completion model fined-tuned on StarCoder for SQL generation tasks",
@@ -13989,7 +13830,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "2.5M",
-      "pullsCount": 2506676,
+      "pullsCount": 2514734,
       "tagCount": 48,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -13997,7 +13838,7 @@
         "7b",
         "15b"
       ],
-      "popularRank": 164,
+      "popularRank": 162,
       "tags": [
         {
           "tag": "sqlcoder:7b",
@@ -14077,6 +13918,86 @@
       "defaultSizeText": "4.1GB"
     },
     {
+      "id": "granite-code",
+      "name": "granite-code",
+      "description": "A family of open foundation models by IBM for Code Intelligence",
+      "updatedRel": "2y",
+      "updatedTitle": "September 3, 2024",
+      "updatedIso": "2024-09-03T00:00:00.000Z",
+      "capabilities": [],
+      "isCloud": false,
+      "isLocal": true,
+      "pullsText": "1.8M",
+      "pullsCount": 1799214,
+      "tagCount": 162,
+      "contextWindow": "125K",
+      "contextTokens": 125000,
+      "paramSizes": [
+        "3b",
+        "8b",
+        "20b",
+        "34b"
+      ],
+      "popularRank": 163,
+      "tags": [
+        {
+          "tag": "granite-code:3b",
+          "shortTag": "3b",
+          "isLatest": true,
+          "isCloud": false,
+          "sizeGB": 2,
+          "minSizeGB": 2,
+          "sizeText": "2.0GB",
+          "contextWindow": "125K"
+        },
+        {
+          "tag": "granite-code:latest",
+          "shortTag": "latest",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 2,
+          "minSizeGB": 2,
+          "sizeText": "2.0GB",
+          "contextWindow": "125K"
+        },
+        {
+          "tag": "granite-code:8b",
+          "shortTag": "8b",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 4.6,
+          "minSizeGB": 4.6,
+          "sizeText": "4.6GB",
+          "contextWindow": "125K"
+        },
+        {
+          "tag": "granite-code:20b",
+          "shortTag": "20b",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 12,
+          "minSizeGB": 12,
+          "sizeText": "12GB",
+          "contextWindow": "8K"
+        },
+        {
+          "tag": "granite-code:34b",
+          "shortTag": "34b",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 19,
+          "minSizeGB": 19,
+          "sizeText": "19GB",
+          "contextWindow": "8K"
+        }
+      ],
+      "hasLocal": true,
+      "hasCloud": false,
+      "defaultTag": "granite-code:3b",
+      "defaultSizeGB": 2,
+      "defaultSizeText": "2.0GB"
+    },
+    {
       "id": "granite3.2-vision",
       "name": "granite3.2-vision",
       "description": "A compact and efficient vision-language model, specifically designed for visual document understanding, enabling automated content extraction from tables, charts, infographics, plots, diagrams, and more.",
@@ -14090,14 +14011,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.1M",
-      "pullsCount": 1079858,
+      "pullsCount": 1080812,
       "tagCount": 5,
       "contextWindow": "16K",
       "contextTokens": 16000,
       "paramSizes": [
         "2b"
       ],
-      "popularRank": 165,
+      "popularRank": 164,
       "tags": [
         {
           "tag": "granite3.2-vision:2b",
@@ -14169,15 +14090,15 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "633.2K",
-      "pullsCount": 633182,
+      "pullsText": "633.8K",
+      "pullsCount": 633827,
       "tagCount": 9,
       "contextWindow": "256K",
       "contextTokens": 256000,
       "paramSizes": [
         "80b"
       ],
-      "popularRank": 166,
+      "popularRank": 165,
       "tags": [
         {
           "tag": "qwen3-next:80b",
@@ -14277,12 +14198,12 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "2M",
-      "pullsCount": 2037976,
+      "pullsCount": 2040560,
       "tagCount": 35,
       "contextWindow": "32K",
       "contextTokens": 32000,
       "paramSizes": [],
-      "popularRank": 167,
+      "popularRank": 166,
       "tags": [
         {
           "tag": "openhermes:v2.5",
@@ -14372,7 +14293,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "2M",
-      "pullsCount": 2043496,
+      "pullsCount": 2045362,
       "tagCount": 70,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -14380,7 +14301,7 @@
         "8x7b",
         "8x22b"
       ],
-      "popularRank": 168,
+      "popularRank": 167,
       "tags": [
         {
           "tag": "dolphin-mixtral:8x7b",
@@ -14460,7 +14381,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "2.3M",
-      "pullsCount": 2251286,
+      "pullsCount": 2255296,
       "tagCount": 100,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -14470,7 +14391,7 @@
         "7b",
         "15b"
       ],
-      "popularRank": 169,
+      "popularRank": 168,
       "tags": [
         {
           "tag": "starcoder:3b",
@@ -14542,7 +14463,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.1M",
-      "pullsCount": 1116891,
+      "pullsCount": 1118085,
       "tagCount": 33,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -14550,7 +14471,7 @@
         "2b",
         "8b"
       ],
-      "popularRank": 170,
+      "popularRank": 169,
       "tags": [
         {
           "tag": "granite3.1-dense:8b",
@@ -14640,14 +14561,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "2M",
-      "pullsCount": 1964210,
+      "pullsCount": 1967579,
       "tagCount": 120,
       "contextWindow": "32K",
       "contextTokens": 32000,
       "paramSizes": [
         "7b"
       ],
-      "popularRank": 171,
+      "popularRank": 170,
       "tags": [
         {
           "tag": "dolphin-mistral:7b",
@@ -14749,14 +14670,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.4M",
-      "pullsCount": 1374701,
+      "pullsCount": 1375516,
       "tagCount": 32,
       "contextWindow": "128K",
       "contextTokens": 128000,
       "paramSizes": [
         "123b"
       ],
-      "popularRank": 172,
+      "popularRank": 171,
       "tags": [
         {
           "tag": "mistral-large:123b",
@@ -14856,14 +14777,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "2.2M",
-      "pullsCount": 2156557,
+      "pullsCount": 2159712,
       "tagCount": 67,
       "contextWindow": "16K",
       "contextTokens": 16000,
       "paramSizes": [
         "33b"
       ],
-      "popularRank": 173,
+      "popularRank": 172,
       "tags": [
         {
           "tag": "wizardcoder:latest",
@@ -14955,14 +14876,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.6M",
-      "pullsCount": 1616126,
+      "pullsCount": 1617185,
       "tagCount": 32,
       "contextWindow": "128K",
       "contextTokens": 128000,
       "paramSizes": [
         "35b"
       ],
-      "popularRank": 174,
+      "popularRank": 173,
       "tags": [
         {
           "tag": "command-r:35b",
@@ -15054,7 +14975,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.1M",
-      "pullsCount": 1127883,
+      "pullsCount": 1129255,
       "tagCount": 33,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -15062,7 +14983,7 @@
         "8b",
         "32b"
       ],
-      "popularRank": 175,
+      "popularRank": 174,
       "tags": [
         {
           "tag": "aya-expanse:8b",
@@ -15152,7 +15073,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.2M",
-      "pullsCount": 1229047,
+      "pullsCount": 1230810,
       "tagCount": 52,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -15161,7 +15082,7 @@
         "7b",
         "72b"
       ],
-      "popularRank": 176,
+      "popularRank": 175,
       "tags": [
         {
           "tag": "qwen2-math:7b",
@@ -15241,7 +15162,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.1M",
-      "pullsCount": 1142298,
+      "pullsCount": 1143788,
       "tagCount": 33,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -15249,7 +15170,7 @@
         "1b",
         "8b"
       ],
-      "popularRank": 177,
+      "popularRank": 176,
       "tags": [
         {
           "tag": "llama-guard3:8b",
@@ -15329,106 +15250,6 @@
       "defaultSizeText": "4.9GB"
     },
     {
-      "id": "granite3-dense",
-      "name": "granite3-dense",
-      "description": "The IBM Granite 2B and 8B models are designed to support tool-based use cases and support for retrieval augmented generation (RAG), streamlining code generation, translation and bug fixing.",
-      "updatedRel": "2y",
-      "updatedTitle": "November 19, 2024",
-      "updatedIso": "2024-11-19T00:00:00.000Z",
-      "capabilities": [
-        "tools"
-      ],
-      "isCloud": false,
-      "isLocal": true,
-      "pullsText": "1.1M",
-      "pullsCount": 1117706,
-      "tagCount": 33,
-      "contextWindow": "4K",
-      "contextTokens": 4000,
-      "paramSizes": [
-        "2b",
-        "8b"
-      ],
-      "popularRank": 178,
-      "tags": [
-        {
-          "tag": "granite3-dense:2b",
-          "shortTag": "2b",
-          "isLatest": true,
-          "isCloud": false,
-          "sizeGB": 1.6,
-          "minSizeGB": 1.6,
-          "sizeText": "1.6GB",
-          "contextWindow": "4K"
-        },
-        {
-          "tag": "granite3-dense:latest",
-          "shortTag": "latest",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 1.6,
-          "minSizeGB": 1.6,
-          "sizeText": "1.6GB",
-          "contextWindow": "4K"
-        },
-        {
-          "tag": "granite3-dense:8b",
-          "shortTag": "8b",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 4.9,
-          "minSizeGB": 4.9,
-          "sizeText": "4.9GB",
-          "contextWindow": "4K"
-        },
-        {
-          "tag": "granite3-dense:2b-instruct-q2_K",
-          "shortTag": "2b-instruct-q2_K",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 1,
-          "minSizeGB": 1,
-          "sizeText": "1.0GB",
-          "contextWindow": "4K"
-        },
-        {
-          "tag": "granite3-dense:2b-instruct-q3_K_S",
-          "shortTag": "2b-instruct-q3_K_S",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 1.2,
-          "minSizeGB": 1.2,
-          "sizeText": "1.2GB",
-          "contextWindow": "4K"
-        },
-        {
-          "tag": "granite3-dense:2b-instruct-q3_K_M",
-          "shortTag": "2b-instruct-q3_K_M",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 1.3,
-          "minSizeGB": 1.3,
-          "sizeText": "1.3GB",
-          "contextWindow": "4K"
-        },
-        {
-          "tag": "granite3-dense:2b-instruct-q3_K_L",
-          "shortTag": "2b-instruct-q3_K_L",
-          "isLatest": false,
-          "isCloud": false,
-          "sizeGB": 1.4,
-          "minSizeGB": 1.4,
-          "sizeText": "1.4GB",
-          "contextWindow": "4K"
-        }
-      ],
-      "hasLocal": true,
-      "hasCloud": false,
-      "defaultTag": "granite3-dense:2b",
-      "defaultSizeGB": 1.6,
-      "defaultSizeText": "1.6GB"
-    },
-    {
       "id": "glm4",
       "name": "glm4",
       "description": "A strong multi-lingual general language model with competitive performance to Llama 3.",
@@ -15439,14 +15260,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.3M",
-      "pullsCount": 1332580,
+      "pullsCount": 1336228,
       "tagCount": 32,
       "contextWindow": "128K",
       "contextTokens": 128000,
       "paramSizes": [
         "9b"
       ],
-      "popularRank": 179,
+      "popularRank": 177,
       "tags": [
         {
           "tag": "glm4:9b",
@@ -15536,6 +15357,106 @@
       "defaultSizeText": "5.5GB"
     },
     {
+      "id": "granite3-dense",
+      "name": "granite3-dense",
+      "description": "The IBM Granite 2B and 8B models are designed to support tool-based use cases and support for retrieval augmented generation (RAG), streamlining code generation, translation and bug fixing.",
+      "updatedRel": "2y",
+      "updatedTitle": "November 19, 2024",
+      "updatedIso": "2024-11-19T00:00:00.000Z",
+      "capabilities": [
+        "tools"
+      ],
+      "isCloud": false,
+      "isLocal": true,
+      "pullsText": "1.1M",
+      "pullsCount": 1119246,
+      "tagCount": 33,
+      "contextWindow": "4K",
+      "contextTokens": 4000,
+      "paramSizes": [
+        "2b",
+        "8b"
+      ],
+      "popularRank": 178,
+      "tags": [
+        {
+          "tag": "granite3-dense:2b",
+          "shortTag": "2b",
+          "isLatest": true,
+          "isCloud": false,
+          "sizeGB": 1.6,
+          "minSizeGB": 1.6,
+          "sizeText": "1.6GB",
+          "contextWindow": "4K"
+        },
+        {
+          "tag": "granite3-dense:latest",
+          "shortTag": "latest",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 1.6,
+          "minSizeGB": 1.6,
+          "sizeText": "1.6GB",
+          "contextWindow": "4K"
+        },
+        {
+          "tag": "granite3-dense:8b",
+          "shortTag": "8b",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 4.9,
+          "minSizeGB": 4.9,
+          "sizeText": "4.9GB",
+          "contextWindow": "4K"
+        },
+        {
+          "tag": "granite3-dense:2b-instruct-q2_K",
+          "shortTag": "2b-instruct-q2_K",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 1,
+          "minSizeGB": 1,
+          "sizeText": "1.0GB",
+          "contextWindow": "4K"
+        },
+        {
+          "tag": "granite3-dense:2b-instruct-q3_K_S",
+          "shortTag": "2b-instruct-q3_K_S",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 1.2,
+          "minSizeGB": 1.2,
+          "sizeText": "1.2GB",
+          "contextWindow": "4K"
+        },
+        {
+          "tag": "granite3-dense:2b-instruct-q3_K_M",
+          "shortTag": "2b-instruct-q3_K_M",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 1.3,
+          "minSizeGB": 1.3,
+          "sizeText": "1.3GB",
+          "contextWindow": "4K"
+        },
+        {
+          "tag": "granite3-dense:2b-instruct-q3_K_L",
+          "shortTag": "2b-instruct-q3_K_L",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 1.4,
+          "minSizeGB": 1.4,
+          "sizeText": "1.4GB",
+          "contextWindow": "4K"
+        }
+      ],
+      "hasLocal": true,
+      "hasCloud": false,
+      "defaultTag": "granite3-dense:2b",
+      "defaultSizeGB": 1.6,
+      "defaultSizeText": "1.6GB"
+    },
+    {
       "id": "codestral",
       "name": "codestral",
       "description": "Codestral is Mistral AI’s first-ever code model designed for code generation tasks.",
@@ -15546,14 +15467,14 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.4M",
-      "pullsCount": 1410317,
+      "pullsCount": 1411234,
       "tagCount": 17,
       "contextWindow": "32K",
       "contextTokens": 32000,
       "paramSizes": [
         "22b"
       ],
-      "popularRank": 180,
+      "popularRank": 179,
       "tags": [
         {
           "tag": "codestral:22b",
@@ -15643,7 +15564,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.2M",
-      "pullsCount": 1191210,
+      "pullsCount": 1193029,
       "tagCount": 67,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -15651,7 +15572,7 @@
         "1.5b",
         "9b"
       ],
-      "popularRank": 181,
+      "popularRank": 180,
       "tags": [
         {
           "tag": "yi-coder:9b",
@@ -15731,6 +15652,85 @@
       "defaultSizeText": "5.0GB"
     },
     {
+      "id": "devstral-2",
+      "name": "devstral-2",
+      "description": "123B model that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
+      "updatedRel": "12mo",
+      "updatedTitle": "December 12, 2025",
+      "updatedIso": "2025-12-12T00:00:00.000Z",
+      "capabilities": [
+        "tools"
+      ],
+      "isCloud": false,
+      "isLocal": true,
+      "pullsText": "399.2K",
+      "pullsCount": 399197,
+      "tagCount": 5,
+      "contextWindow": "256K",
+      "contextTokens": 256000,
+      "paramSizes": [
+        "123b"
+      ],
+      "popularRank": 181,
+      "tags": [
+        {
+          "tag": "devstral-2:123b",
+          "shortTag": "123b",
+          "isLatest": true,
+          "isCloud": false,
+          "sizeGB": 75,
+          "minSizeGB": 75,
+          "sizeText": "75GB",
+          "contextWindow": "256K"
+        },
+        {
+          "tag": "devstral-2:latest",
+          "shortTag": "latest",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 75,
+          "minSizeGB": 75,
+          "sizeText": "75GB",
+          "contextWindow": "256K"
+        },
+        {
+          "tag": "devstral-2:123b-instruct-2512-q4_K_M",
+          "shortTag": "123b-instruct-2512-q4_K_M",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 75,
+          "minSizeGB": 75,
+          "sizeText": "75GB",
+          "contextWindow": "256K"
+        },
+        {
+          "tag": "devstral-2:123b-instruct-2512-q8_0",
+          "shortTag": "123b-instruct-2512-q8_0",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 133,
+          "minSizeGB": 133,
+          "sizeText": "133GB",
+          "contextWindow": "256K"
+        },
+        {
+          "tag": "devstral-2:123b-instruct-2512-fp16",
+          "shortTag": "123b-instruct-2512-fp16",
+          "isLatest": false,
+          "isCloud": false,
+          "sizeGB": 250,
+          "minSizeGB": 250,
+          "sizeText": "250GB",
+          "contextWindow": "256K"
+        }
+      ],
+      "hasLocal": true,
+      "hasCloud": false,
+      "defaultTag": "devstral-2:123b",
+      "defaultSizeGB": 75,
+      "defaultSizeText": "75GB"
+    },
+    {
       "id": "exaone-deep",
       "name": "exaone-deep",
       "description": "EXAONE Deep exhibits superior capabilities in various reasoning tasks including math and coding benchmarks, ranging from 2.4B to 32B parameters developed and released by LG AI Research.",
@@ -15740,8 +15740,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "814.3K",
-      "pullsCount": 814284,
+      "pullsText": "814.9K",
+      "pullsCount": 814895,
       "tagCount": 13,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -15830,7 +15830,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.7M",
-      "pullsCount": 1653634,
+      "pullsCount": 1654315,
       "tagCount": 15,
       "contextWindow": "2K",
       "contextTokens": 2000,
@@ -15939,7 +15939,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1M",
-      "pullsCount": 1033966,
+      "pullsCount": 1035031,
       "tagCount": 33,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -16037,7 +16037,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.3M",
-      "pullsCount": 1281557,
+      "pullsCount": 1282847,
       "tagCount": 34,
       "contextWindow": "160K",
       "contextTokens": 160000,
@@ -16125,7 +16125,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1M",
-      "pullsCount": 1028749,
+      "pullsCount": 1030222,
       "tagCount": 49,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -16214,7 +16214,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.7M",
-      "pullsCount": 1685108,
+      "pullsCount": 1689144,
       "tagCount": 174,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -16293,7 +16293,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.1M",
-      "pullsCount": 1108763,
+      "pullsCount": 1109955,
       "tagCount": 17,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -16400,7 +16400,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.6M",
-      "pullsCount": 1591327,
+      "pullsCount": 1592042,
       "tagCount": 18,
       "contextWindow": "2K",
       "contextTokens": 2000,
@@ -16499,7 +16499,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.3M",
-      "pullsCount": 1300590,
+      "pullsCount": 1302861,
       "tagCount": 4,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -16566,7 +16566,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.2M",
-      "pullsCount": 1150425,
+      "pullsCount": 1152585,
       "tagCount": 65,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -16646,7 +16646,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.3M",
-      "pullsCount": 1265304,
+      "pullsCount": 1266396,
       "tagCount": 22,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -16744,7 +16744,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1M",
-      "pullsCount": 1001098,
+      "pullsCount": 1001980,
       "tagCount": 33,
       "contextWindow": "250K",
       "contextTokens": 250000,
@@ -16842,7 +16842,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.2M",
-      "pullsCount": 1176852,
+      "pullsCount": 1177964,
       "tagCount": 33,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -16942,7 +16942,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.1M",
-      "pullsCount": 1072283,
+      "pullsCount": 1073194,
       "tagCount": 33,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -17040,7 +17040,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.6M",
-      "pullsCount": 1567554,
+      "pullsCount": 1569481,
       "tagCount": 17,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -17147,7 +17147,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.2M",
-      "pullsCount": 1181803,
+      "pullsCount": 1182589,
       "tagCount": 30,
       "contextWindow": "64K",
       "contextTokens": 64000,
@@ -17225,8 +17225,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "985.4K",
-      "pullsCount": 985372,
+      "pullsText": "985.9K",
+      "pullsCount": 985927,
       "tagCount": 3,
       "contextWindow": "",
       "contextTokens": 0,
@@ -17283,7 +17283,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.4M",
-      "pullsCount": 1435682,
+      "pullsCount": 1436918,
       "tagCount": 50,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -17390,7 +17390,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.1M",
-      "pullsCount": 1104358,
+      "pullsCount": 1105367,
       "tagCount": 35,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -17488,7 +17488,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.4M",
-      "pullsCount": 1362231,
+      "pullsCount": 1364368,
       "tagCount": 64,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -17586,7 +17586,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.1M",
-      "pullsCount": 1073264,
+      "pullsCount": 1074257,
       "tagCount": 35,
       "contextWindow": "1M",
       "contextTokens": 1000000,
@@ -17664,7 +17664,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.2M",
-      "pullsCount": 1206841,
+      "pullsCount": 1208508,
       "tagCount": 84,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -17742,7 +17742,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.3M",
-      "pullsCount": 1289464,
+      "pullsCount": 1291121,
       "tagCount": 50,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -17849,7 +17849,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.1M",
-      "pullsCount": 1113896,
+      "pullsCount": 1115459,
       "tagCount": 35,
       "contextWindow": "16K",
       "contextTokens": 16000,
@@ -17947,7 +17947,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.3M",
-      "pullsCount": 1338952,
+      "pullsCount": 1340129,
       "tagCount": 40,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -18045,7 +18045,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.4M",
-      "pullsCount": 1365777,
+      "pullsCount": 1372544,
       "tagCount": 38,
       "contextWindow": "2K",
       "contextTokens": 2000,
@@ -18134,7 +18134,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.4M",
-      "pullsCount": 1379241,
+      "pullsCount": 1381411,
       "tagCount": 111,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -18223,7 +18223,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.4M",
-      "pullsCount": 1371462,
+      "pullsCount": 1372702,
       "tagCount": 49,
       "contextWindow": "2K",
       "contextTokens": 2000,
@@ -18312,7 +18312,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.1M",
-      "pullsCount": 1143105,
+      "pullsCount": 1143974,
       "tagCount": 36,
       "contextWindow": "16K",
       "contextTokens": 16000,
@@ -18398,8 +18398,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "719.9K",
-      "pullsCount": 719870,
+      "pullsText": "720.7K",
+      "pullsCount": 720724,
       "tagCount": 9,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -18497,7 +18497,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.2M",
-      "pullsCount": 1164071,
+      "pullsCount": 1165109,
       "tagCount": 33,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -18595,7 +18595,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.3M",
-      "pullsCount": 1317540,
+      "pullsCount": 1319335,
       "tagCount": 63,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -18694,8 +18694,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "761.1K",
-      "pullsCount": 761110,
+      "pullsText": "761.8K",
+      "pullsCount": 761759,
       "tagCount": 17,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -18801,8 +18801,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "644.7K",
-      "pullsCount": 644693,
+      "pullsText": "646K",
+      "pullsCount": 645979,
       "tagCount": 13,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -18891,7 +18891,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.2M",
-      "pullsCount": 1234181,
+      "pullsCount": 1235954,
       "tagCount": 35,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -18989,7 +18989,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.1M",
-      "pullsCount": 1119660,
+      "pullsCount": 1121124,
       "tagCount": 80,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -19088,8 +19088,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "666.5K",
-      "pullsCount": 666503,
+      "pullsText": "667.1K",
+      "pullsCount": 667109,
       "tagCount": 17,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -19197,8 +19197,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "629.3K",
-      "pullsCount": 629293,
+      "pullsText": "629.8K",
+      "pullsCount": 629772,
       "tagCount": 17,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -19305,7 +19305,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.1M",
-      "pullsCount": 1089197,
+      "pullsCount": 1090474,
       "tagCount": 67,
       "contextWindow": "64K",
       "contextTokens": 64000,
@@ -19403,7 +19403,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1M",
-      "pullsCount": 1028411,
+      "pullsCount": 1029260,
       "tagCount": 32,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -19510,7 +19510,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.1M",
-      "pullsCount": 1053259,
+      "pullsCount": 1054159,
       "tagCount": 36,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -19598,8 +19598,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "863.5K",
-      "pullsCount": 863535,
+      "pullsText": "864.3K",
+      "pullsCount": 864348,
       "tagCount": 21,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -19705,8 +19705,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "979K",
-      "pullsCount": 978957,
+      "pullsText": "980K",
+      "pullsCount": 980029,
       "tagCount": 33,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -19801,7 +19801,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.2M",
-      "pullsCount": 1158339,
+      "pullsCount": 1160121,
       "tagCount": 64,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -19889,8 +19889,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "257.1K",
-      "pullsCount": 257099,
+      "pullsText": "257.7K",
+      "pullsCount": 257702,
       "tagCount": 5,
       "contextWindow": "160K",
       "contextTokens": 160000,
@@ -19967,7 +19967,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.1M",
-      "pullsCount": 1103797,
+      "pullsCount": 1105232,
       "tagCount": 49,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -20075,8 +20075,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "499.8K",
-      "pullsCount": 499815,
+      "pullsText": "500.6K",
+      "pullsCount": 500557,
       "tagCount": 9,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -20174,7 +20174,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1M",
-      "pullsCount": 1016291,
+      "pullsCount": 1017330,
       "tagCount": 33,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -20271,8 +20271,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "732.3K",
-      "pullsCount": 732332,
+      "pullsText": "732.9K",
+      "pullsCount": 732939,
       "tagCount": 17,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -20378,8 +20378,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "652.3K",
-      "pullsCount": 652283,
+      "pullsText": "652.8K",
+      "pullsCount": 652755,
       "tagCount": 17,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -20487,8 +20487,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "943.2K",
-      "pullsCount": 943218,
+      "pullsText": "944.3K",
+      "pullsCount": 944287,
       "tagCount": 17,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -20594,8 +20594,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "956.2K",
-      "pullsCount": 956241,
+      "pullsText": "957.1K",
+      "pullsCount": 957117,
       "tagCount": 22,
       "contextWindow": "2K",
       "contextTokens": 2000,
@@ -20693,7 +20693,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1.1M",
-      "pullsCount": 1057041,
+      "pullsCount": 1058334,
       "tagCount": 49,
       "contextWindow": "16K",
       "contextTokens": 16000,
@@ -20799,8 +20799,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "962.9K",
-      "pullsCount": 962922,
+      "pullsText": "963.7K",
+      "pullsCount": 963682,
       "tagCount": 33,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -20907,7 +20907,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1M",
-      "pullsCount": 1029789,
+      "pullsCount": 1030912,
       "tagCount": 49,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -20997,8 +20997,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "525.9K",
-      "pullsCount": 525861,
+      "pullsText": "526.9K",
+      "pullsCount": 526852,
       "tagCount": 3,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -21054,8 +21054,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "599K",
-      "pullsCount": 598997,
+      "pullsText": "599.6K",
+      "pullsCount": 599602,
       "tagCount": 18,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -21152,7 +21152,7 @@
       "isCloud": false,
       "isLocal": true,
       "pullsText": "1M",
-      "pullsCount": 1019018,
+      "pullsCount": 1020443,
       "tagCount": 73,
       "contextWindow": "2K",
       "contextTokens": 2000,
@@ -21276,8 +21276,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "448.1K",
-      "pullsCount": 448136,
+      "pullsText": "448.5K",
+      "pullsCount": 448531,
       "tagCount": 9,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -21374,8 +21374,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "956.6K",
-      "pullsCount": 956570,
+      "pullsText": "957.4K",
+      "pullsCount": 957390,
       "tagCount": 32,
       "contextWindow": "16K",
       "contextTokens": 16000,
@@ -21481,8 +21481,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "571.3K",
-      "pullsCount": 571270,
+      "pullsText": "572.1K",
+      "pullsCount": 572143,
       "tagCount": 17,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -21588,8 +21588,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "608.4K",
-      "pullsCount": 608434,
+      "pullsText": "609.3K",
+      "pullsCount": 609259,
       "tagCount": 17,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -21695,8 +21695,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "602.9K",
-      "pullsCount": 602850,
+      "pullsText": "603.7K",
+      "pullsCount": 603666,
       "tagCount": 17,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -21802,8 +21802,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "771.7K",
-      "pullsCount": 771653,
+      "pullsText": "772.3K",
+      "pullsCount": 772312,
       "tagCount": 18,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -21901,8 +21901,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "462.5K",
-      "pullsCount": 462474,
+      "pullsText": "463.7K",
+      "pullsCount": 463684,
       "tagCount": 6,
       "contextWindow": "",
       "contextTokens": 0,
@@ -21989,8 +21989,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "345.4K",
-      "pullsCount": 345358,
+      "pullsText": "346K",
+      "pullsCount": 345984,
       "tagCount": 5,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -22066,8 +22066,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "455.4K",
-      "pullsCount": 455360,
+      "pullsText": "455.9K",
+      "pullsCount": 455914,
       "tagCount": 13,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -22157,8 +22157,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "561.6K",
-      "pullsCount": 561591,
+      "pullsText": "562.1K",
+      "pullsCount": 562067,
       "tagCount": 17,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -22264,8 +22264,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "443.2K",
-      "pullsCount": 443196,
+      "pullsText": "443.8K",
+      "pullsCount": 443798,
       "tagCount": 9,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -22362,8 +22362,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "578K",
-      "pullsCount": 577980,
+      "pullsText": "578.5K",
+      "pullsCount": 578539,
       "tagCount": 17,
       "contextWindow": "2K",
       "contextTokens": 2000,
@@ -22472,8 +22472,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "190.6K",
-      "pullsCount": 190585,
+      "pullsText": "191.2K",
+      "pullsCount": 191169,
       "tagCount": 3,
       "contextWindow": "128K",
       "contextTokens": 128000,
@@ -22530,8 +22530,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "765.9K",
-      "pullsCount": 765888,
+      "pullsText": "766.4K",
+      "pullsCount": 766361,
       "tagCount": 17,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -22639,8 +22639,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "371.1K",
-      "pullsCount": 371092,
+      "pullsText": "371.7K",
+      "pullsCount": 371658,
       "tagCount": 5,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -22716,8 +22716,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "628.6K",
-      "pullsCount": 628635,
+      "pullsText": "629.1K",
+      "pullsCount": 629141,
       "tagCount": 18,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -22813,8 +22813,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "606.9K",
-      "pullsCount": 606899,
+      "pullsText": "607.4K",
+      "pullsCount": 607391,
       "tagCount": 19,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -22910,8 +22910,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "687.6K",
-      "pullsCount": 687606,
+      "pullsText": "688.1K",
+      "pullsCount": 688104,
       "tagCount": 18,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -23017,8 +23017,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "565.9K",
-      "pullsCount": 565904,
+      "pullsText": "566.7K",
+      "pullsCount": 566694,
       "tagCount": 17,
       "contextWindow": "16K",
       "contextTokens": 16000,
@@ -23124,8 +23124,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "581.8K",
-      "pullsCount": 581767,
+      "pullsText": "582.3K",
+      "pullsCount": 582347,
       "tagCount": 18,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -23231,8 +23231,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "594.8K",
-      "pullsCount": 594827,
+      "pullsText": "595.3K",
+      "pullsCount": 595338,
       "tagCount": 18,
       "contextWindow": "16K",
       "contextTokens": 16000,
@@ -23338,8 +23338,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "576.9K",
-      "pullsCount": 576898,
+      "pullsText": "577.4K",
+      "pullsCount": 577417,
       "tagCount": 18,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -23445,8 +23445,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "367.5K",
-      "pullsCount": 367480,
+      "pullsText": "368K",
+      "pullsCount": 367973,
       "tagCount": 10,
       "contextWindow": "8K",
       "contextTokens": 8000,
@@ -23543,8 +23543,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "581.4K",
-      "pullsCount": 581421,
+      "pullsText": "582.1K",
+      "pullsCount": 582122,
       "tagCount": 17,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -23650,8 +23650,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "635.4K",
-      "pullsCount": 635357,
+      "pullsText": "635.9K",
+      "pullsCount": 635867,
       "tagCount": 19,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -23757,8 +23757,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "608.2K",
-      "pullsCount": 608180,
+      "pullsText": "608.8K",
+      "pullsCount": 608755,
       "tagCount": 18,
       "contextWindow": "16K",
       "contextTokens": 16000,
@@ -23864,8 +23864,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "560.4K",
-      "pullsCount": 560381,
+      "pullsText": "560.9K",
+      "pullsCount": 560861,
       "tagCount": 17,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -23973,8 +23973,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "262.7K",
-      "pullsCount": 262656,
+      "pullsText": "263.1K",
+      "pullsCount": 263138,
       "tagCount": 5,
       "contextWindow": "16K",
       "contextTokens": 16000,
@@ -24050,8 +24050,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "528.3K",
-      "pullsCount": 528284,
+      "pullsText": "529.5K",
+      "pullsCount": 529467,
       "tagCount": 16,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -24165,8 +24165,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "538.3K",
-      "pullsCount": 538280,
+      "pullsText": "538.7K",
+      "pullsCount": 538728,
       "tagCount": 16,
       "contextWindow": "16K",
       "contextTokens": 16000,
@@ -24272,8 +24272,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "290.4K",
-      "pullsCount": 290366,
+      "pullsText": "290.9K",
+      "pullsCount": 290851,
       "tagCount": 5,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -24349,8 +24349,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "553.6K",
-      "pullsCount": 553646,
+      "pullsText": "554.1K",
+      "pullsCount": 554104,
       "tagCount": 17,
       "contextWindow": "2K",
       "contextTokens": 2000,
@@ -24456,8 +24456,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "546K",
-      "pullsCount": 546023,
+      "pullsText": "546.5K",
+      "pullsCount": 546490,
       "tagCount": 17,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -24563,8 +24563,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "325.6K",
-      "pullsCount": 325586,
+      "pullsText": "326.1K",
+      "pullsCount": 326101,
       "tagCount": 7,
       "contextWindow": "4K",
       "contextTokens": 4000,
@@ -24660,8 +24660,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "399.5K",
-      "pullsCount": 399528,
+      "pullsText": "400K",
+      "pullsCount": 400022,
       "tagCount": 7,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -24759,8 +24759,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "320.4K",
-      "pullsCount": 320436,
+      "pullsText": "320.9K",
+      "pullsCount": 320949,
       "tagCount": 3,
       "contextWindow": "",
       "contextTokens": 0,
@@ -24818,8 +24818,8 @@
       ],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "223.9K",
-      "pullsCount": 223946,
+      "pullsText": "224.2K",
+      "pullsCount": 224220,
       "tagCount": 5,
       "contextWindow": "16K",
       "contextTokens": 16000,
@@ -24895,8 +24895,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "241K",
-      "pullsCount": 240986,
+      "pullsText": "241.5K",
+      "pullsCount": 241479,
       "tagCount": 5,
       "contextWindow": "32K",
       "contextTokens": 32000,
@@ -24972,8 +24972,8 @@
       "capabilities": [],
       "isCloud": false,
       "isLocal": true,
-      "pullsText": "365.7K",
-      "pullsCount": 365721,
+      "pullsText": "366.9K",
+      "pullsCount": 366882,
       "tagCount": 7,
       "contextWindow": "2K",
       "contextTokens": 2000,
